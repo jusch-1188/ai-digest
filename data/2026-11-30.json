@@ -1,0 +1,109 @@
+[
+  {
+    "section": "models",
+    "headline": "OpenAI's Astra and Sol updates quietly shift toward cost control",
+    "summary": "TLDR AI reports that OpenAI's Astra 6.2 and Sol 6.2 updates show measurable drops in reasoning depth and output-token length compared to prior versions, prompting criticism that the models are being tuned for cost efficiency rather than raw capability. The pattern suggests OpenAI is trading some reasoning performance for cheaper inference as usage scales.",
+    "foryou": "If you're benchmarking Astra/Sol in a pipeline, re-run your eval suite before assuming parity with earlier versions — a quiet cost-control pass can silently degrade reasoning-heavy tasks.",
+    "specs": [
+      {
+        "label": "Models affected",
+        "value": "Astra 6.2, Sol 6.2"
+      },
+      {
+        "label": "Change",
+        "value": "Reduced reasoning + output tokens vs. prior versions"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/"
+  },
+  {
+    "section": "models",
+    "headline": "Anthropic builds a Google Drive file browser straight into Claude",
+    "summary": "Anthropic is developing an integration that lets users browse, search, and filter their Google Docs, Sheets, and Slides directly inside Claude's interface, currently appearing as a separate sidebar item. The feature may eventually be folded into Claude's revamped Projects experience.",
+    "foryou": "Worth tracking if your agentic workflows pull context from Google Workspace — a native file browser could replace custom MCP/connector glue you're maintaining today.",
+    "specs": [
+      {
+        "label": "Status",
+        "value": "In development, not yet public"
+      },
+      {
+        "label": "Scope",
+        "value": "Google Docs, Sheets, Slides browsing + search/filter"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://www.testingcatalog.com/anthropic-prepares-google-drive-file-browser-for-claude/"
+  },
+  {
+    "section": "industry",
+    "headline": "Claude Code engineer Thariq Shihipar joins OpenAI",
+    "summary": "Thariq Shihipar, who built key parts of Anthropic's Claude Code, has joined OpenAI. His move continues a string of Claude Code team departures to OpenAI over the past several weeks, with OpenAI saying he'll work on AI products reaching over a billion people.",
+    "source": "TLDR AI",
+    "date": "2026-11-30"
+  },
+  {
+    "section": "industry",
+    "headline": "Bezos defends his access to Trump, talks up Project Prometheus",
+    "summary": "In a new episode of Semafor's Compound Interest, Jeff Bezos told Liz Hoffman he won't apologize for his access to President Trump, arguing that \"picking a villain is good politics but a terrible technique for solving problems.\" He and Prometheus co-founder Vik Bajaj made the case for their industrial AI startup's push into manufacturing.",
+    "source": "Semafor",
+    "date": "2026-11-30",
+    "url": "https://semafor.com/s/squuezbmvg"
+  },
+  {
+    "section": "tips",
+    "headline": "Why MCP is quietly becoming the backbone of agent tooling",
+    "summary": "Linear, Notion, and Atlassian are adopting MCP for serious tool management, with growing traffic and tool-call volume. New additions — Code Mode for efficient tool calling, integrated Skills, and MCP Events for real-time updates — are pushing MCP toward becoming a default coordination layer for multi-agent systems in 2027, though observability and security still lag.",
+    "foryou": "If your pipelines aren't on MCP yet, Code Mode and MCP Events are worth evaluating now — they could cut the glue code you're writing for tool calling and status updates.",
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://www.philschmid.de/mcp-2027"
+  },
+  {
+    "section": "tips",
+    "headline": "LayerStream cuts MoE fine-tuning GPU costs by streaming layers from host memory",
+    "summary": "Nebius's LayerStream training engine keeps optimizer state and activations in host memory and streams each layer's working state to the GPU only when needed. On 16 H200 GPUs it finished a 25.8M-token pass in 7.1 minutes versus 22.4 for a tuned Megatron-LM trainer — 3.15x the throughput at 68% lower GPU cost per token.",
+    "foryou": "If you're fine-tuning MoE models on a tight GPU budget, this technique could meaningfully cut your training bill without touching model quality.",
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://nebius.com/blog/posts/layerstream-moe-fine-tuning"
+  },
+  {
+    "section": "tips",
+    "headline": "Treat your LLM choice like a software dependency, not a fixed foundation",
+    "summary": "The essay argues an LLM you build on is a dependency in the same sense as any software library — it bloats, drifts, and can quietly become a liability as providers update or deprecate it. It calls for AI builders to adopt software-supply-chain habits (pinning, regression testing, abstraction layers) for the models they depend on.",
+    "foryou": "Worth auditing your own stack: do you have a version-pinning and regression-test strategy for every model API you call, the way you would for an npm package?",
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html"
+  },
+  {
+    "section": "tips",
+    "headline": "The case for building your own AI harness instead of renting one",
+    "summary": "A Semafor tech columnist argues that relying on plug-and-play agent harnesses like Codex, Cowork, or Hermes leaves builders dependent on companies that could vanish or change terms overnight. A personal harness — built once, maintained periodically — gives full control and visibility over your own data and workflow, at the cost of upfront setup time.",
+    "foryou": "Given how much of your pipeline already runs through Codex/Cowork-style tools, map out what breaks for you if one of those vendors disappeared tomorrow — and whether a thin personal orchestration layer is worth the setup cost.",
+    "source": "Semafor",
+    "date": "2026-11-30",
+    "url": "https://semafor.com/s/9z5xiwg201"
+  },
+  {
+    "section": "tips",
+    "headline": "New llama.cpp benchmark dashboard tracks AMD Ryzen/Radeon inference performance",
+    "summary": "Hugging Face published a llama.cpp × AMD benchmark dashboard that lets developers track inference performance across llama.cpp builds, models, and quantization levels on Ryzen and Radeon hardware.",
+    "foryou": "If you're running local inference on AMD hardware, this dashboard is a quick way to pick the best quantization/build combo before committing to a deployment config.",
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+  },
+  {
+    "section": "tips",
+    "headline": "Nous Research readies a redesigned Hermes Desktop app for next week",
+    "summary": "Nous Research plans to ship a redesigned version of its Hermes Desktop agent app next week, featuring a new centralized home screen and customizable agent pages.",
+    "foryou": "Worth a look if you're evaluating open alternatives to Claude Desktop/ChatGPT desktop for running local or self-hosted agents.",
+    "source": "TLDR AI",
+    "date": "2026-11-30",
+    "url": "https://www.testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week/"
+  }
+]
