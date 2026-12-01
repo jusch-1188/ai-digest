@@ -1,0 +1,148 @@
+[
+  {
+    "section": "models",
+    "headline": "Liquid AI launches d1-ultra, a probability-based decision model",
+    "summary": "Liquid AI's d1-ultra takes text, images, or both along with a yes/no, multiple-choice, or scoring question, and returns calibrated probabilities in a single forward pass with no token generation. Liquid says it outperforms its previous model and every other decision model on the Artificial Analysis Decision Index by at least 8 points across 112 evaluations. Pricing is $0.042 per million input tokens, with images billed at 1.5 tokens per 32x32 patch.",
+    "foryou": "If you run classification, moderation, or routing steps in an agentic pipeline, swapping a generation call for a single-pass probability check like this could cut latency and cost sharply — worth benchmarking against your current judge-model setup.",
+    "specs": [
+      { "label": "Price", "value": "$0.042 / 1M input tokens" },
+      { "label": "Benchmark", "value": "Decision Index leader, +8pts over rivals" },
+      { "label": "Availability", "value": "Liquid AI API now; Vercel & OpenRouter soon" },
+      { "label": "Output", "value": "Calibrated probabilities, no tokens generated" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://www.liquid.ai/blog/d1-ultra"
+  },
+  {
+    "section": "models",
+    "headline": "Open-source Sophon-Realtime v1 brings full-duplex voice with laughs and sighs",
+    "summary": "Sophon-Realtime v1 is an open full-duplex voice model family that listens while you talk, picks up on how you say things, and answers with a voice that laughs, sighs, and breathes. Its Tag build tops VoiceBench (82.8) and Big Bench Audio (81.8%) among open full-duplex models, and leads on paralinguistic understanding ahead of Gemini 3.8 Flash and Qwen3-Omni. It runs on a single 80GB GPU and switches between English and Chinese.",
+    "foryou": "A fully open, Apache-2.0, commercially usable full-duplex voice model is a real self-hosted alternative to closed voice APIs if you're building voice agents — the single-GPU footprint makes it realistic to run yourself.",
+    "specs": [
+      { "label": "Parameters", "value": "32B shared backbone (Tag/Flash/E2E builds)" },
+      { "label": "Hardware", "value": "1x 80GB GPU (Tag/Flash), 2x 80GB (E2E)" },
+      { "label": "VoiceBench", "value": "82.8 — #1 among open full-duplex models" },
+      { "label": "License", "value": "Apache-2.0, free for commercial use" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://github.com/adventists-ai/sophon-realtime"
+  },
+  {
+    "section": "models",
+    "headline": "NVIDIA open-sources Nemotron-Labs-Image, a 30B autoregressive image generator",
+    "summary": "NVIDIA released weights, tokenizer, and inference code for Nemotron-Labs-Image-30B-A3B, an autoregressive (not diffusion) image generator that activates 3B of its 30B parameters per step. It scores 92.86 on GenEval, ahead of GPT Image 2 (89.00) and Qwen-Image (86.83), and 91.50 on WISE Verified versus FLUX.2 Dev's 56.50. A broader toolkit for editable webpages, slides, and figures is still awaiting legal clearance.",
+    "foryou": "Autoregressive image generation that beats diffusion baselines on GenEval and ships with open weights is worth testing if you need programmatically editable visual output rather than a flat raster from a closed API.",
+    "specs": [
+      { "label": "Parameters", "value": "30B total / 3B active per step" },
+      { "label": "GenEval", "value": "92.86 vs GPT Image 2's 89.00" },
+      { "label": "WISE Verified", "value": "91.50 vs FLUX.2 Dev's 56.50" },
+      { "label": "License", "value": "NVIDIA non-commercial research license" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+  },
+  {
+    "section": "industry",
+    "headline": "Sierra raises $1.75B Series F at $30B valuation, doubling in six months",
+    "summary": "Customer-service AI agent startup Sierra closed a $1.75B Series F led by Greenoaks and Lightspeed, with earlier investors adding on, at a $30B valuation — roughly double its May price. The report puts the deal at about 75x ARR, with ARR estimated above $400M.",
+    "source": "Web (also: i10X)",
+    "date": "2026-12-01",
+    "url": "https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026"
+  },
+  {
+    "section": "industry",
+    "headline": "Ex-Microsoft AI leaders raise $277M to build non-Nvidia inference data centers",
+    "summary": "Marlowe, founded by former Microsoft AI leaders Dan Lewis and Kutta Srinivasan, raised a $277M seed to build inference data centers running on Etched and AMD chips instead of Nvidia GPUs. The company's first site is due to go live in December 2026.",
+    "source": "Web (also: i10X)",
+    "date": "2026-12-01",
+    "url": "https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026"
+  },
+  {
+    "section": "industry",
+    "headline": "Dreamer creator Danijar Hafner raises $110M seed for robot world models",
+    "summary": "Embo, a pre-product startup building world models for robotics founded by Danijar Hafner (creator of the Dreamer agent family), raised a $110M seed from Andreessen Horowitz, Khosla, DST Global, and NVIDIA.",
+    "source": "Web (also: i10X)",
+    "date": "2026-12-01",
+    "url": "https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026"
+  },
+  {
+    "section": "industry",
+    "headline": "Amazon acqui-hires Decart's team to speed up its Trainium chips",
+    "summary": "Amazon is absorbing optimization-software startup Decart's tech stack and its three co-founders — not the company itself — in a move aimed at making its in-house Trainium chips competitive enough to pull inference workloads away from Nvidia GPUs. No price was disclosed.",
+    "source": "Web (also: i10X)",
+    "date": "2026-12-01",
+    "url": "https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026"
+  },
+  {
+    "section": "industry",
+    "headline": "A dormant Google account plus a gifted Gemini trial tripped a fraud ban, not Antigravity",
+    "summary": "A viral report that Google disabled a user's account after they used Gemini turned out to be caused by fraud-detection signals — a long-dormant account activating a gifted trial period — not by normal Antigravity usage. The episode still highlights the risk of tying an AI coding subscription to a primary Google account.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://flaviocopes.com/google-ai-account-bans/"
+  },
+  {
+    "section": "industry",
+    "headline": "Google builds curated plugin \"Bundles\" and a custom-agent screen into Antigravity",
+    "summary": "Google is adding Bundles — curated plugin sets for common roles — plus a dedicated screen for creating custom agents inside its Antigravity coding IDE, expanding the product's agentic-coding ecosystem.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/"
+  },
+  {
+    "section": "industry",
+    "headline": "LessWrong essay argues Anthropic's race-then-align strategy is 'deeply flawed'",
+    "summary": "A widely discussed LessWrong post argues Anthropic's strategy — racing to the most capable AI it thinks it can control, pausing to burn its lead on alignment research, then finishing the intelligence explosion for a 'pivotal act' — is flawed, and that the company should reconsider before committing further.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+  },
+  {
+    "section": "tips",
+    "headline": "Task framing barely moved Claude Code's output quality in a reproduced test",
+    "summary": "A preliminary experiment telling Claude Code its output would become AI training data, with the model and tasks unchanged, first showed GPU code quality dropping 25%. A larger rerun shrank that gap to an inconclusive 7%.",
+    "foryou": "Don't over-index on framing tricks to boost agent output quality — this suggests the effect is far smaller and noisier than a single small test implies, so validate any prompt-framing 'hack' on a larger sample before baking it into your pipeline.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+    "section": "tips",
+    "headline": "Cutting the number of functions exposed to an LLM agent beats designing for humans",
+    "summary": "A rework of MindRoom's tool design led to a dramatic reduction in the number of functions exposed to the agent and in token usage, reinforcing that tool and function design for AI agents should optimize differently than API design for human developers.",
+    "foryou": "Audit your own agent's tool surface: fewer, broader functions with clearer boundaries likely beat a human-style fine-grained API, since every extra function costs context tokens on every call.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://www.nijho.lt/post/designing-functions-for-ai/"
+  },
+  {
+    "section": "tips",
+    "headline": "Build your own private eval suite instead of trusting public benchmarks",
+    "summary": "A deep dive on AI evaluation argues companies should pick models from public benchmarks but ship products based on private evals built from real work, and that teams need to test their own tests, weighing cost and effort on the same axis as quality.",
+    "foryou": "If you don't already have a private eval harness built from your own production traces, this is the nudge to build one before your next model upgrade decision instead of relying on leaderboard scores.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://pengandy.com/blog/2026/evals/"
+  },
+  {
+    "section": "tips",
+    "headline": "Auto Ontology open-sources automatic context-grounding for agents via MCP",
+    "summary": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, or API — covering what a business concept means, where it lives, and whether to trust it. It leads the BIRD-Interact and BEAVER text-to-SQL benchmarks.",
+    "foryou": "If your agents keep guessing at column meanings or business definitions across messy enterprise data, this is a drop-in MCP server worth trying before you hand-roll your own context layer.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://github.com/NVIDIA/auto-ontology"
+  },
+  {
+    "section": "tips",
+    "headline": "Code-as-illustration is beating dedicated image models for diagrams, Simon Willison argues",
+    "summary": "Frontier LLMs have gotten good enough at design that images written as code, like SVG posters, are often more useful than output from dedicated image models, because code-based images can be edited directly, keep text legible, and avoid pixel-generation glitches. Dedicated image models still win for photorealism.",
+    "foryou": "Next time you need a diagram or illustration from an LLM, ask for SVG or code output instead of a raster image — you'll get something that can actually be edited afterward.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  }
+]
