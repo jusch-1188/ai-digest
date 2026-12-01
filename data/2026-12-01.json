@@ -17,12 +17,12 @@
   {
     "section": "models",
     "headline": "Open-source Sophon-Realtime v1 brings full-duplex voice with laughs and sighs",
-    "summary": "Sophon-Realtime v1 is an open full-duplex voice model family that listens while you talk, picks up on how you say things, and answers with a voice that laughs, sighs, and breathes. Its Tag build tops VoiceBench (82.8) and Big Bench Audio (81.8%) among open full-duplex models, and leads on paralinguistic understanding ahead of Gemini 3.8 Flash and Qwen3-Omni. It runs on a single 80GB GPU and switches between English and Chinese.",
+    "summary": "Sophon-Realtime v1 is an open full-duplex voice model family that listens while you talk, picks up on how you say things, and answers with a voice that laughs, sighs, and breathes. Its Tag build tops VoiceBench (82.8) and Big Bench Audio (81.8%) among open full-duplex models. It runs on a single 80GB GPU and switches between English and Chinese.",
     "foryou": "A fully open, Apache-2.0, commercially usable full-duplex voice model is a real self-hosted alternative to closed voice APIs if you're building voice agents — the single-GPU footprint makes it realistic to run yourself.",
     "specs": [
       { "label": "Parameters", "value": "32B shared backbone (Tag/Flash/E2E builds)" },
       { "label": "Hardware", "value": "1x 80GB GPU (Tag/Flash), 2x 80GB (E2E)" },
-      { "label": "VoiceBench", "value": "82.8 — #1 among open full-duplex models" },
+      { "label": "VoiceBench", "value": "82.8 — leads open full-duplex models" },
       { "label": "License", "value": "Apache-2.0, free for commercial use" }
     ],
     "source": "TLDR AI",
@@ -46,6 +46,22 @@
   },
   {
     "section": "industry",
+    "headline": "Anthropic delays its next model, Amodei calls on Congress to 'pace the frontier'",
+    "summary": "Dario Amodei's essay said Anthropic will delay the pretraining of its next major Claude model by about six weeks for extra safety work, and urged Congress to pass laws limiting recursive AI self-improvement. OpenAI's Altman echoed calls for shared safety standards the same day. Anthropic shares climbed above $100 for the first time since its November IPO (priced at $83) on the news.",
+    "source": "Web (also: AP, Axios, CNBC, TechCrunch)",
+    "date": "2026-12-01",
+    "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic says its AI found a crack in a post-quantum encryption standard",
+    "summary": "Reuters, the Wall Street Journal, and the Guardian reported Anthropic is preparing to announce that its AI identified a weakness in cryptography designed to resist quantum-computer attacks. The news lands the same week as Anthropic's model-delay announcement and its climb past $100 a share.",
+    "source": "Web (also: WSJ, The Guardian)",
+    "date": "2026-12-01",
+    "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/"
+  },
+  {
+    "section": "industry",
     "headline": "Sierra raises $1.75B Series F at $30B valuation, doubling in six months",
     "summary": "Customer-service AI agent startup Sierra closed a $1.75B Series F led by Greenoaks and Lightspeed, with earlier investors adding on, at a $30B valuation — roughly double its May price. The report puts the deal at about 75x ARR, with ARR estimated above $400M.",
     "source": "Web (also: i10X)",
@@ -62,14 +78,6 @@
   },
   {
     "section": "industry",
-    "headline": "Dreamer creator Danijar Hafner raises $110M seed for robot world models",
-    "summary": "Embo, a pre-product startup building world models for robotics founded by Danijar Hafner (creator of the Dreamer agent family), raised a $110M seed from Andreessen Horowitz, Khosla, DST Global, and NVIDIA.",
-    "source": "Web (also: i10X)",
-    "date": "2026-12-01",
-    "url": "https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026"
-  },
-  {
-    "section": "industry",
     "headline": "Amazon acqui-hires Decart's team to speed up its Trainium chips",
     "summary": "Amazon is absorbing optimization-software startup Decart's tech stack and its three co-founders — not the company itself — in a move aimed at making its in-house Trainium chips competitive enough to pull inference workloads away from Nvidia GPUs. No price was disclosed.",
     "source": "Web (also: i10X)",
@@ -78,27 +86,11 @@
   },
   {
     "section": "industry",
-    "headline": "A dormant Google account plus a gifted Gemini trial tripped a fraud ban, not Antigravity",
-    "summary": "A viral report that Google disabled a user's account after they used Gemini turned out to be caused by fraud-detection signals — a long-dormant account activating a gifted trial period — not by normal Antigravity usage. The episode still highlights the risk of tying an AI coding subscription to a primary Google account.",
-    "source": "TLDR AI",
+    "headline": "Monzo co-founder Tom Blomfield reportedly leaves Anthropic's compute team after under six months",
+    "summary": "Tom Blomfield — Monzo and GoCardless co-founder and a Y Combinator partner — joined Anthropic's compute team in July 2026 to work with co-founder Tom Brown on compute issues for Claude. Tech.eu reports he has since left, though neither he nor Anthropic has confirmed it. The exit comes weeks after Anthropic's record $81.3B IPO.",
+    "source": "Web (also: Tech Funding News)",
     "date": "2026-12-01",
-    "url": "https://flaviocopes.com/google-ai-account-bans/"
-  },
-  {
-    "section": "industry",
-    "headline": "Google builds curated plugin \"Bundles\" and a custom-agent screen into Antigravity",
-    "summary": "Google is adding Bundles — curated plugin sets for common roles — plus a dedicated screen for creating custom agents inside its Antigravity coding IDE, expanding the product's agentic-coding ecosystem.",
-    "source": "TLDR AI",
-    "date": "2026-12-01",
-    "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/"
-  },
-  {
-    "section": "industry",
-    "headline": "LessWrong essay argues Anthropic's race-then-align strategy is 'deeply flawed'",
-    "summary": "A widely discussed LessWrong post argues Anthropic's strategy — racing to the most capable AI it thinks it can control, pausing to burn its lead on alignment research, then finishing the intelligence explosion for a 'pivotal act' — is flawed, and that the company should reconsider before committing further.",
-    "source": "TLDR AI",
-    "date": "2026-12-01",
-    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+    "url": "https://tech.eu/2026/11/25/tom-blomfield-leaves-anthropic-after-less-than-six-months/"
   },
   {
     "section": "tips",
@@ -111,6 +103,15 @@
   },
   {
     "section": "tips",
+    "headline": "Why AI agents are switching from tool calls to writing code directly",
+    "summary": "A growing pattern in agent design, dubbed 'code mode,' has agents write and execute code directly instead of making discrete tool calls for every action, cutting round-trips and giving the agent more flexibility to compose logic itself.",
+    "foryou": "If your agentic pipeline leans heavily on many small tool calls, look at letting the agent write a short script against your tool SDK instead — it often cuts latency and token overhead versus a call-by-call loop.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://saybackend.com/blog/code-mode-explained/"
+  },
+  {
+    "section": "tips",
     "headline": "Cutting the number of functions exposed to an LLM agent beats designing for humans",
     "summary": "A rework of MindRoom's tool design led to a dramatic reduction in the number of functions exposed to the agent and in token usage, reinforcing that tool and function design for AI agents should optimize differently than API design for human developers.",
     "foryou": "Audit your own agent's tool surface: fewer, broader functions with clearer boundaries likely beat a human-style fine-grained API, since every extra function costs context tokens on every call.",
@@ -120,29 +121,20 @@
   },
   {
     "section": "tips",
-    "headline": "Build your own private eval suite instead of trusting public benchmarks",
-    "summary": "A deep dive on AI evaluation argues companies should pick models from public benchmarks but ship products based on private evals built from real work, and that teams need to test their own tests, weighing cost and effort on the same axis as quality.",
-    "foryou": "If you don't already have a private eval harness built from your own production traces, this is the nudge to build one before your next model upgrade decision instead of relying on leaderboard scores.",
-    "source": "TLDR AI",
-    "date": "2026-12-01",
-    "url": "https://pengandy.com/blog/2026/evals/"
-  },
-  {
-    "section": "tips",
-    "headline": "Auto Ontology open-sources automatic context-grounding for agents via MCP",
-    "summary": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, or API — covering what a business concept means, where it lives, and whether to trust it. It leads the BIRD-Interact and BEAVER text-to-SQL benchmarks.",
-    "foryou": "If your agents keep guessing at column meanings or business definitions across messy enterprise data, this is a drop-in MCP server worth trying before you hand-roll your own context layer.",
-    "source": "TLDR AI",
-    "date": "2026-12-01",
-    "url": "https://github.com/NVIDIA/auto-ontology"
-  },
-  {
-    "section": "tips",
     "headline": "Code-as-illustration is beating dedicated image models for diagrams, Simon Willison argues",
     "summary": "Frontier LLMs have gotten good enough at design that images written as code, like SVG posters, are often more useful than output from dedicated image models, because code-based images can be edited directly, keep text legible, and avoid pixel-generation glitches. Dedicated image models still win for photorealism.",
     "foryou": "Next time you need a diagram or illustration from an LLM, ask for SVG or code output instead of a raster image — you'll get something that can actually be edited afterward.",
     "source": "TLDR AI",
     "date": "2026-12-01",
     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+    "section": "tips",
+    "headline": "A dormant Google account plus a gifted Gemini trial tripped a fraud ban, not Antigravity",
+    "summary": "A viral report that Google disabled a user's account after they used Gemini turned out to be caused by fraud-detection signals — a long-dormant account activating a gifted trial period — not by normal Antigravity usage. The episode still highlights the risk of tying an AI coding subscription to a primary Google account.",
+    "foryou": "If you run Antigravity or Gemini subscriptions through a primary Google account, keep it active with normal logins and be cautious about stacking gifted trials — fraud signals, not the AI tool itself, caused this ban.",
+    "source": "TLDR AI",
+    "date": "2026-12-01",
+    "url": "https://flaviocopes.com/google-ai-account-bans/"
   }
 ]
