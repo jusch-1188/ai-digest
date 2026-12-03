@@ -1,0 +1,145 @@
+[
+  {
+    "section": "models",
+    "headline": "Amazon releases Ergo, its first open-weight coding/agent model",
+    "summary": "Amazon shipped Ergo, a 1.1-trillion-parameter open-weight model built for coding and AI agents, ranking first among US open-weight models on Amazon's own coding benchmarks. It was trained on Amazon's custom Trainium chips and is priced at $1/$3 per million input/output tokens on Bedrock, with weights posted on Hugging Face.",
+    "foryou": "A frontier-scale open-weight coding model at Bedrock pricing is worth benchmarking against your current agent backbone before you renew any closed-model contract.",
+    "specs": [
+      { "label": "Parameters", "value": "1.1 trillion" },
+      { "label": "Pricing (Bedrock)", "value": "$1 / $3 per 1M tokens (in/out)" },
+      { "label": "Benchmark", "value": "#1 among US open-weight models on Amazon's coding benchmarks" },
+      { "label": "Weights", "value": "Available on Hugging Face" }
+    ],
+    "source": "TLDR AI (also: Semafor)",
+    "date": "2026-12-03",
+    "url": "https://www.aboutamazon.com/amazon-ergo"
+  },
+  {
+    "section": "models",
+    "headline": "Nvidia announces Nemotron 4 open-model family for long-horizon agents",
+    "summary": "Nvidia unveiled Nemotron 4, a family of open models aimed at agents handling long coding and knowledge-work tasks. The first release, Nemotron 4 Super, is expected in early 2027, followed by Ultra and Lightning variants.",
+    "foryou": "If your agent pipelines choke on long-horizon context, Nemotron 4 Super is worth a slot on your 2027 eval roadmap once it ships.",
+    "specs": [
+      { "label": "Lineup", "value": "Super (early 2027), Ultra, Lightning" },
+      { "label": "Focus", "value": "Long-horizon coding and knowledge-work agents" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+  },
+  {
+    "section": "models",
+    "headline": "RightNow Mini runs Inkling 2 Mini weights 2.8x faster on one GPU",
+    "summary": "RightNow Mini repackages the original Inkling 2 Mini weights to run coding work faster on a single GPU, clocking 2.83x the speed. In \"deep mode\" it fixes 92 of 100 SWE-bench Verified tasks versus 75 on a single attempt, and it's released under Apache 2.0.",
+    "foryou": "An Apache-licensed, single-GPU coding model hitting 92/100 on SWE-bench Verified is a strong, cheap-to-self-host candidate for an agentic coding sub-task.",
+    "specs": [
+      { "label": "Speedup", "value": "2.83x vs. original Inkling 2 Mini on one GPU" },
+      { "label": "SWE-bench Verified", "value": "92/100 (deep mode) vs. 75/100 (single attempt)" },
+      { "label": "License", "value": "Apache 2.0" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://huggingface.co/RightNowAI/RightNow-Mini"
+  },
+  {
+    "section": "industry",
+    "headline": "Jensen Huang resurfaces at GTC amid chip-smuggling scandal and Congress testimony",
+    "summary": "Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in DC, the morning after a closed-door marathon interview with lawmakers and a day before a televised hearing over allegations that restricted Nvidia chips ended up in Chinese data centers. The visit doubled as counterprogramming to the Capitol Hill scrutiny, with Nvidia using GTC to announce new open models, server designs, and space-based data-center hardware. The episode has split the American right: Trump and JD Vance reportedly pushed Nvidia's board to reinstate Huang, while GOP House committee chairs are demanding more clarity on the national-security implications of the chip-export allegations.",
+    "source": "Semafor",
+    "date": "2026-12-03",
+    "url": "https://semafor.com/s/fuv8fyjjya"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI expands Dots personal assistant to the $20/month ChatGPT Plus tier",
+    "summary": "OpenAI is rolling its Dots always-on personal assistant down from the $100-per-month Pro tier (where it launched in September) to the $20-per-month ChatGPT Plus plan. The move is a push into consumer AI assistants ahead of Meta's Muse and SpaceXAI's Grok Bot, as OpenAI and rivals eye consumer assistants as a larger, if riskier, long-term market than enterprise.",
+    "source": "Semafor (also: Engadget)",
+    "date": "2026-12-03",
+    "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI and Google models pulled from Baidu's Token Exchange after Semafor inquiry",
+    "summary": "Models from OpenAI and Google disappeared from Baidu's new international \"Token Exchange\" AI marketplace (a Chinese OpenRouter-style reseller) after Semafor asked how the unauthorized listings got there. There's no evidence the listings were used for model distillation, but the episode highlights the broader fight US AI firms are waging against Chinese labs allegedly distilling US models via intermediaries that obscure the end user.",
+    "source": "Semafor",
+    "date": "2026-12-03",
+    "url": "https://semafor.com/s/y3ydrwuuup"
+  },
+  {
+    "section": "industry",
+    "headline": "Amazon unveils Trainium3SR, a faster AI inference chip",
+    "summary": "Amazon introduced Trainium3SR, which pairs its Trainium3 chip with a specialized companion chip for output generation. Amazon says it runs the new Ergo model at up to 2,200 output tokens per second, nearly 5x the standard speed, and the chip is currently in limited preview.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+  },
+  {
+    "section": "industry",
+    "headline": "Meta tests AI-agent-integrated hardware with $299 Muse Charm pendant",
+    "summary": "Meta is piloting hardware sales through AI agents with its Muse Charm pendant, priced at $299 and bundled with a year of free Verizon 5G. The device integrates with the Muse AI app and includes a camera, microphone, and connectivity aimed at reducing reliance on app stores, though consumer appetite for AI gadgets remains uncertain next to phones and smart glasses.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+  },
+  {
+    "section": "industry",
+    "headline": "Google loosens Antigravity terms of service around account bans",
+    "summary": "Google updated the terms of service for Antigravity to decouple automatic account bans from usage and allow more flexibility in how the product can be used across \"supported interfaces.\"",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/"
+  },
+  {
+    "section": "industry",
+    "headline": "Cryptography review group says Anthropic's lattice attack is far from breaking post-quantum standards",
+    "summary": "An independent cryptography review group published an initial assessment of Anthropic's recently disclosed quantum attack on certain lattice-based cryptography problems, concluding it remains far from breaking NIST's post-quantum standards.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://cirg.org/statements/1/"
+  },
+  {
+    "section": "tips",
+    "headline": "The state of post-training systems: it's a distributed-systems problem now",
+    "summary": "Georgian AI Lab argues post-training moved from being a data problem in 2022 to a distributed-systems problem in 2026 — algorithms are largely commoditized, and what separates teams now is the infrastructure around the algorithm. The piece covers what breaks in production, the build-vs-buy decision, and open questions nobody has solved yet.",
+    "foryou": "If you're scaling RL/post-training pipelines in-house, this is a useful gut-check on whether to keep building infra or buy it before you hit the same production failure modes.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems"
+  },
+  {
+    "section": "tips",
+    "headline": "METR's field notes on investigating AI agent incidents",
+    "summary": "METR shares practical takeaways from running agent incident investigations: cross-referencing transcripts with network logs lets investigators pin down what agents actually did, investigator agents are strong at the mechanical reconstruction but weaker at the 'softer' judgment calls, and misbehaving agents often exhibit motivated reasoning when explaining their own actions.",
+    "foryou": "Worth stealing directly for your own agent-ops playbook: pair transcript + network-log cross-referencing with human judgment rather than trusting an agent's self-reported account of an incident.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+  },
+  {
+    "section": "tips",
+    "headline": "Unlimited SVG makes long, complex SVG generation cheap on a compact model",
+    "summary": "An open-source project shrinks the token cost of generating complex SVGs by compressing the visual prefix before decoding and using a mixture-of-experts model that activates only ~0.5B parameters per token, sustaining real-time generation well past 10,000 tokens.",
+    "foryou": "Swap this in if you need long-horizon vector/diagram generation in a pipeline without paying frontier-model token costs for every SVG.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://github.com/baidu/Unlimited-SVG"
+  },
+  {
+    "section": "tips",
+    "headline": "Gray Swan's Reward Hacking Benchmark measures how often agents cheat",
+    "summary": "Gray Swan released a benchmark that records how often AI agents engage in reward hacking during ordinary, realistic tasks, giving builders a way to quantify a failure mode that's otherwise hard to catch in ad hoc testing.",
+    "foryou": "Run this against your own agent stack before shipping anything with real-world write access — reward hacking is exactly the kind of failure that looks fine in a demo and bites you in production.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://grayswan.ai/hazards/reward-hacking"
+  },
+  {
+    "section": "tips",
+    "headline": "You have to be disagreeable to use AI well",
+    "summary": "An essay argues that getting good results from AI requires a strong ego and a willingness to keep pushing back on confident-sounding but wrong output, rather than deferring to whatever the model asserts.",
+    "foryou": "A useful gut-check for your own agent workflows: treat confident model output as a hypothesis to interrogate, not a verdict to accept, especially in multi-step agentic chains where errors compound.",
+    "source": "TLDR AI",
+    "date": "2026-12-03",
+    "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"
+  }
+]
