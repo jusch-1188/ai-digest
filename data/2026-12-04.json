@@ -1,0 +1,148 @@
+[
+  {
+    "section": "models",
+    "headline": "Google launches Gemini 4 Live: 0.39s voice latency, proactive video awareness",
+    "summary": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation, both building on the 3.8-generation Live models. Gemini 4 Live cuts initial response latency to 0.39 seconds (from over a second previously) and adds adjustable \"thinking levels\" for multi-step tool use, custom voice replication, and \"proactive video\" where the model speaks up unprompted when a live camera or screen feed changes. Gemini 4 Live Translate nearly halves translation start-up delay (from 3+ seconds to under 2) across more than 70 languages. Both roll out across the Gemini app, Search Live, intelligent eyewear, AI Studio, and the Live API, with business API access coming soon.",
+    "foryou": "If you're building voice agents or multimodal pipelines, the proactive-video behavior and sub-400ms response time make the Live API worth testing against whatever stack you're using today for real-time tool-calling.",
+    "specs": [
+      {
+        "label": "Initial latency",
+        "value": "0.39s (vs 1s+ on Gemini 3.8 Live)"
+      },
+      {
+        "label": "Speed vs prior gen",
+        "value": "3x+ faster"
+      },
+      {
+        "label": "Tau Voice v2 score",
+        "value": "79.6% (up from 65.1%)"
+      },
+      {
+        "label": "Translate languages",
+        "value": "70+"
+      },
+      {
+        "label": "Translate latency",
+        "value": "<2s (down from 3s+)"
+      },
+      {
+        "label": "Availability",
+        "value": "Gemini app, Search Live, eyewear, AI Studio, Live API"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "section": "models",
+    "headline": "A $0-to-train 3.4B model beats Opus 5.5 10/10 on \"sounding human\"",
+    "summary": "An independent developer trained Inkling-2-Mini, a 3.4B-parameter LoRA fine-tune, for free using Tinker's training infrastructure, using just 619 real human tweets scraped from 64 accounts. In blind evaluations it beat Claude Opus 5.5 ten times out of ten on sounding authentically human rather than AI-generated. The write-up walks through how to train and run the model locally.",
+    "foryou": "Small, cheaply fine-tuned models that specifically target \"humanness\" are a cheap lever for anything you're building that needs text to pass as human-written — worth testing against your own tone or detection requirements before reaching for a frontier model.",
+    "specs": [
+      {
+        "label": "Parameters",
+        "value": "3.4B"
+      },
+      {
+        "label": "Training cost",
+        "value": "$0 (on Tinker)"
+      },
+      {
+        "label": "Training data",
+        "value": "619 tweets from 64 accounts"
+      },
+      {
+        "label": "Result",
+        "value": "Beat Opus 5.5 10/10 on \"sounding human\""
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://rnikhil.com/2026/12/02/playing-with-inkling-mini"
+  },
+  {
+    "section": "industry",
+    "headline": "Jeff Dean's new startup Discovery Loop raises $1.2B seed to automate scientific research",
+    "summary": "Discovery Loop, a public benefit corporation co-founded by ex-Google Jeff Dean alongside Sanjay Ghemawat, Quoc Le, and Oriol Vinyals, raised a $1.2B seed round led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet, and 200+ angel investors (including Geoffrey Hinton, Yann LeCun, and Fei-Fei Li) also participating. The 43-person startup has built its own version control, distributed file system, cluster scheduler, and collaboration-focused coding harness, and plans to use AI agents to run research experiments and interpret results. Dean claims the team is \"10x as productive per person\" as comparable teams, though that figure is self-reported and unverified. Discovery Loop says it has started sharing early results with a small group of unnamed interested companies.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+  },
+  {
+    "section": "industry",
+    "headline": "DeepSeek software update makes Huawei's Ascend chip pull 37% of Blackwell's hourly inference revenue",
+    "summary": "DeepSeek shipped a DeepInfer runtime update built on Huawei's CANN 9.3 stack, co-designing its V4.1-Flash model to scale decode across Ascend 950DT optical supernodes. Per-card decode throughput rose from 2,469 to about 6,800 tokens/sec (a 2.75x gain) at similar per-token latency. Per DeepSeek's own deployment disclosure, a 950DT card now generates $17.60/hour at off-peak pricing versus $47.50/hour for an Nvidia Blackwell (SM100) card — about 37% of Blackwell's hourly revenue (rounded to ~40% in some coverage) — despite the Ascend chip having only about 17% of Blackwell's peak FP8 FLOPS and half its HBM bandwidth. Prefill throughput still trails Blackwell roughly 3x, and training remains compute-bound.",
+    "source": "Web (also: TLDR AI)",
+    "date": "2026-12-04",
+    "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/"
+  },
+  {
+    "section": "industry",
+    "headline": "New RSI Bench finds AI agents can't yet reliably improve themselves",
+    "summary": "Scale AI's RSI Bench, built with 60 AI researchers who contributed 45 tasks across 10 R&D areas, tests whether agents can choose experiments, interpret results, and produce improvements that hold up under independent evaluation — the core loop needed for recursive self-improvement. Initial tests found current agents aren't yet proficient enough at this loop for genuine recursive self-improvement, giving a concrete, if sobering, benchmark for one of the industry's most-hyped claims.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://labs.scale.com/blog/rsi-bench"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI data: business users now send 3.5x more weekly requests to frontier reasoning models",
+    "summary": "An OpenAI Economic Research study of ChatGPT Business and Enterprise users found that weekly requests to frontier reasoning models (like GPT-5.5-Thinking and GPT-6-Astra) grew 3.5-fold per active business user between April 20 and November 22, far outpacing the 1.4x growth in overall requests per user over the same period. Usage grew fastest in technical departments like engineering and IT, and the study found a 0.34 correlation across 19 departments between GDPval capability gains and usage growth — suggesting heavy users are shifting an increasing share of their workload specifically onto frontier reasoning models as they improve.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+  },
+  {
+    "section": "industry",
+    "headline": "Cognition gives Devin's cloud coding sessions dedicated GPUs",
+    "summary": "Cognition added GPU support to Devin's cloud machines, giving each coding session access to its own Nvidia T4 GPU — letting the AI coding agent run machine-learning workloads, test CUDA code, and work on GPU-accelerated projects directly inside its sandboxed environment rather than needing a separate local setup.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://devin.ai/blog/devin-gets-a-gpu"
+  },
+  {
+    "section": "industry",
+    "headline": "New benchmark builds coding tasks by deleting the core code out of published papers",
+    "summary": "FrontierCS 2, from UC Berkeley's BAIR lab, is a 48-task benchmark built by stripping the core implementation out of a published paper's own code repository and asking AI agents to rebuild it to match or beat the original authors' results. It's designed to test genuine research-engineering ability rather than benchmark memorization, since each task is grounded in a real paper's actual codebase.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+  },
+  {
+    "section": "tips",
+    "headline": "\"The bitter lesson for agent memory\": raw log search beats compression for agent recall",
+    "summary": "A deep-dive argues that memory systems which compress an agent's history into summaries or embeddings lose task-relevant information at compression time. Letting an agent instead run SQL-style queries and search directly over its own uncompressed event log — deferring compression until the moment it's actually needed — matches or beats specialized memory systems across all major memory benchmarks, and the approach scales with model intelligence rather than fighting against it.",
+    "foryou": "If you're building agent memory for long-running pipelines, this is a direct challenge to summarization-based memory architectures — worth testing a raw-log-plus-query approach before investing further in a vector-store memory layer.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  },
+  {
+    "section": "tips",
+    "headline": "OpenAI open-sources mcpfs: turns any MCP server into a mountable filesystem",
+    "summary": "mcpfs is OpenAI's new open-source tool that exposes MCP servers as a read-only filesystem, mountable locally or inside a Linux VM. Each MCP resource becomes a file, each skill becomes a directory, and each tool becomes an executable script runnable straight from a shell — letting any shell-based workflow or agent interact with MCP servers using ordinary file operations instead of the MCP protocol directly.",
+    "foryou": "Directly useful for your own MCP-heavy agentic pipelines — it lets you script against MCP tools with plain shell commands (cat, ls, run a script) instead of writing MCP client code, which is a much faster way to prototype or debug a new server.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://github.com/openai/mcpfs"
+  },
+  {
+    "section": "tips",
+    "headline": "DistillKit packages logit- and hidden-state-based LLM distillation into one toolkit",
+    "summary": "Arcee AI's DistillKit provides ready-to-use tooling for researching and applying open-source LLM distillation methods, currently supporting logit-based and hidden-states-based distillation, with supervised fine-tuning, DPO, and continued pre-training support planned. It works with both online and offline distillation workflows.",
+    "foryou": "If you're trying to shrink a frontier model down to a cheaper, faster one for a specific agentic task, DistillKit gives you a maintained starting point instead of building a distillation pipeline from scratch.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://www.arcee.ai/tools/distillkit"
+  },
+  {
+    "section": "tips",
+    "headline": "Qualia runs ML research experiments in parallel and writes up the results",
+    "summary": "Qualia, from Quadrillion, is an autonomous research tool that runs experiments, interprets results, and proposes new directions across parallel, scalable workflows — including training transformers and testing improvements on WikiText-103. It tracks findings in a shared knowledge graph for traceability and produces publication-ready write-ups of what it finds, with collaborative cloud capabilities for team use.",
+    "foryou": "Worth a look if you're running your own ablations or hyperparameter sweeps — the parallel-experiment-plus-writeup loop could cut a lot of the manual bookkeeping out of iterative model research.",
+    "source": "TLDR AI",
+    "date": "2026-12-04",
+    "url": "https://quadrillion.ai/qualia"
+  }
+]
