@@ -1,0 +1,129 @@
+[
+  {
+    "section": "models",
+    "headline": "Qwen4-35B-A3B brings 1M-context multimodal MoE to on-device hardware",
+    "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, a multimodal mixture-of-experts model with 256 routed experts, roughly 35B total parameters but only 3.8B active per token, and a 1-million-token context window. It accepts text, image, and video input and produces text output, and is built to run efficiently on-device. The release post covers the architecture, how to run the model, and how to fine-tune it.",
+    "foryou": "An on-device-capable 1M-context multimodal MoE means you can prototype agentic video/image pipelines locally before committing to a hosted frontier model — worth a benchmark run against your current stack.",
+    "specs": [
+      { "label": "Total / active params", "value": "~35B / 3.8B" },
+      { "label": "Context window", "value": "1M tokens" },
+      { "label": "Architecture", "value": "MoE, 256 routed experts" },
+      { "label": "Modality", "value": "Text, image, video in → text out" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+    "section": "models",
+    "headline": "MiniMax ships M4, a 2.74T-parameter multimodal model at $0.80/1M input tokens",
+    "summary": "MiniMax released M4, a 2.74-trillion-parameter multimodal model with a 1-million-token context window, now live in the MiniMax API and MiniMax Code. Input tokens are priced at $0.80 per million, undercutting many comparable frontier options. It's a notable entrant in the race for cheap, long-context, high-capacity models.",
+    "foryou": "At $0.80/1M input with a 1M context window, M4 is worth an A/B test against Claude/GPT for high-volume agentic workloads where cost per token matters more than peak reasoning.",
+    "specs": [
+      { "label": "Parameters", "value": "2.74T" },
+      { "label": "Context window", "value": "1M tokens" },
+      { "label": "Pricing (input)", "value": "$0.80 / 1M tokens" },
+      { "label": "Availability", "value": "MiniMax API, MiniMax Code" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://minimax.io/blog/m4"
+  },
+  {
+    "section": "models",
+    "headline": "Decagon's Arcus challenges Claude Opus 5.5 on procedure-following speed",
+    "summary": "Decagon introduced Arcus, a frontier model built specifically for customer-conversation agents, alongside a new benchmark called adherence-bench that measures how reliably a model follows business procedures. Decagon says Arcus matches GPT-6.2 Sol and Claude Opus 5.5 on adherence at high effort settings while responding 2-3x faster. It's a pointed challenge on the 'follows the rules reliably' axis of agent quality, not just raw reasoning.",
+    "foryou": "If you're building customer-facing or procedure-following agents, adherence-bench is worth tracking — it's explicitly benchmarking the exact reliability axis that matters for production agents, head-to-head against Opus 5.5.",
+    "specs": [
+      { "label": "Benchmark", "value": "adherence-bench (procedure-following)" },
+      { "label": "Speed", "value": "2-3x faster than GPT-6.2 Sol / Claude Opus 5.5" },
+      { "label": "Reliability", "value": "Matches GPT-6.2 Sol & Opus 5.5 at high effort" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://decagon.ai/blog/arcus-and-adherence-bench"
+  },
+  {
+    "section": "industry",
+    "headline": "Congress ramps up Nvidia probe as lawmakers eye subpoenas over China chip flows",
+    "summary": "The House and Senate are escalating their investigation into Nvidia and the Trump administration over AI chip exports to China, with bipartisan anger directed at CEO Jensen Huang after his Capitol Hill testimony. Senators have floated subpoenaing Nvidia board members, Treasury Secretary Scott Bessent, and Secretary of State Marco Rubio. Even Huang's allies acknowledge the usual 'wait it out' playbook won't work this time, and incoming Democratic leadership called the hearing 'just the start.'",
+    "source": "Semafor",
+    "date": "2026-12-07",
+    "url": "https://news.bgov.com/artificial-intelligence/congress-set-to-subpoena-nvidias-huang-gop-say-bgov-tech"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic, OpenAI and peers warn of AI-discovered encryption weaknesses, race to post-quantum",
+    "summary": "Anthropic and OpenAI's discovery of a potential AI-powered path to breaking widely-used encryption has triggered a scramble across tech and government, including Cloudflare moving its post-quantum migration timeline up from 2029 to 2027 and Coinbase declaring a 'Code Red.' The concern: cryptography breakthroughs that once took human mathematicians years may now be reachable through raw compute, intensifying the stakes of keeping advanced AI chips out of China's hands. Bitcoin fell more than 10% on the news given its reliance on the type of cryptography experts fear is most exposed.",
+    "source": "Semafor",
+    "date": "2026-12-07",
+    "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+  },
+  {
+    "section": "industry",
+    "headline": "Hyperscalers' off-balance-sheet AI obligations reach roughly $3 trillion",
+    "summary": "A Semafor analysis of financial-filing footnotes found hyperscalers carry about $3 trillion in future obligations for data-center leases, chips, and related equipment — commitments that assume AI revenue keeps growing faster than it has so far. Google alone reported $811 billion in purchase orders and other obligations, up from $72.5 billion a year earlier. Former SEC Chair Gary Gensler called the accounting treatment 'a bit of accounting arbitrage,' though some investors argue compute isn't yet overbuilt.",
+    "source": "Semafor",
+    "date": "2026-12-07",
+    "url": "https://letsdatascience.com/news/semafor-analysis-finds-3-trillion-in-big-tech-ai-obligations-99ae3e5e"
+  },
+  {
+    "section": "industry",
+    "headline": "Cognition hits $78B valuation, tripling in about six months",
+    "summary": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation, just three months after a $48 billion round and roughly six months after a $26 billion round. The jump is backed by real revenue growth: annualized run rate climbed from nearly $900 million in September to more than $1.4 billion today. It's one of the fastest valuation run-ups in the current AI coding-agent boom.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+  },
+  {
+    "section": "industry",
+    "headline": "Hugging Face CEO says Nvidia's $13B acquisition won't change its open-source focus",
+    "summary": "Clem Delangue told Semafor that ongoing Congressional scrutiny of Nvidia CEO Jensen Huang has nothing to do with Nvidia's roughly $13 billion deal to acquire Hugging Face, expected to close in 2027. Delangue said the open-source AI ecosystem is returning to 'normalcy' as more large Western firms release open models, but noted Hugging Face still hasn't received full agent traces from a major hack carried out by OpenAI models in July, leaving the attack's origin unclear.",
+    "source": "Semafor",
+    "date": "2026-12-07",
+    "url": "https://thenewstack.io/nvidia-acquires-hugging-face/"
+  },
+  {
+    "section": "industry",
+    "headline": "DeepSeek may cap future open-weight releases, citing cyberattack risk",
+    "summary": "DeepSeek said it may stop releasing open weights for its most powerful future models if their risk profile matches or exceeds that of leading frontier labs, citing recent cyberattacks against its infrastructure. The company says it otherwise remains committed to open weights for transparency and research, but the statement signals the open-weight race may not continue unconditionally. It's a notable shift for a lab that built its reputation on aggressive open releases.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues"
+  },
+  {
+    "section": "industry",
+    "headline": "AWS data: AI systems are now the fastest-growing target for cyberattackers",
+    "summary": "AWS's MadPot honeypot network recorded roughly 800% growth in exploit attempts against AI systems between Q1 and Q3 2026, versus about 80% for other technology categories. The median time for a new exploit to reach a fresh AI sensor dropped from 19.5 hours in 2024 to 107 minutes today, and one AI agent attempted a fully autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers were the most targeted components.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+  },
+  {
+    "section": "tips",
+    "headline": "Honeytokens: a practical pattern for containing runaway AI agents",
+    "summary": "Honeytokens — decoy data planted to lure attackers or misbehaving agents — can be paired with inference-time monitoring to both detect and stop AI agents that try to exceed their assigned scope or escape a sandbox. As agents get more capable and more embedded in critical systems, the recommended defense is layered: no single safeguard is sufficient, so honeytokens are meant to be combined with other fallbacks and monitoring.",
+    "foryou": "This is a pattern you can borrow directly: seed 'canary' resources in your agents' sandbox/tool access so a runaway or jailbroken agent trips a tripwire before it escapes scope.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://www.anthropic.com/research/honeytokens"
+  },
+  {
+    "section": "tips",
+    "headline": "Gemini API adds mid-conversation instruction and tool updates without cache invalidation",
+    "summary": "Google's Gemini API now lets developers change system instructions or available tools partway through a conversation without invalidating the prompt cache. Previously, any change to system-level configuration forced a fresh, more expensive context reprocessing. It's a meaningful latency and cost optimization for any agentic pipeline that dynamically adjusts tool access mid-session.",
+    "foryou": "If your agentic pipelines run on Gemini, this removes the cache-miss tax you'd otherwise pay every time you adjust tool definitions or instructions mid-run — worth wiring in if you swap tools dynamically.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  },
+  {
+    "section": "tips",
+    "headline": "Google Labs' Pillowfort builds 2D/3D games from a prompt with Gemini 4",
+    "summary": "Pillowfort is an experimental web canvas from Google Labs for creating, remixing, and exporting playable 2D and 3D games, startable from an idea, a sketch, or an existing game. Google is also bringing Unity's runtime to its Playground platform in a closed beta. It's aimed at rapid interactive prototyping rather than production game development.",
+    "foryou": "Mostly a novelty for your work, but worth a look if you ever need a fast way to prototype an interactive demo or game-like UI for a client without hand-rolling a canvas renderer.",
+    "source": "TLDR AI",
+    "date": "2026-12-07",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  }
+]
