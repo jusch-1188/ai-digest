@@ -1,0 +1,166 @@
+[
+  {
+    "section": "models",
+    "headline": "Amazon launches Ergo, its first frontier open-weight coding model",
+    "summary": "Amazon's Frontier Model Research team released Ergo, a 1.1T-parameter MoE model (55B active) built for coding agents and long multi-step engineering tasks that always reasons. Amazon says it's the strongest U.S. open-weight coding model, though Moonshot's Kimi K3.1 Pro still beats it on most public benchmarks and closed models lead on long-horizon work. Weights are on Hugging Face under an open-weights license free for commercial use below $20M revenue, and it's live on Bedrock.",
+    "foryou": "A genuinely open US frontier coding model you can self-host changes your build-vs-buy calculus for agentic pipelines where you don't want vendor lock-in or data leaving your infra.",
+    "specs": [
+      {
+        "label": "Parameters",
+        "value": "1.1T total / 55B active (MoE)"
+      },
+      {
+        "label": "Context",
+        "value": "1M in / 128K out"
+      },
+      {
+        "label": "DeepSWE",
+        "value": "74.2% (vs Kimi K3.1 Pro 77.9%)"
+      },
+      {
+        "label": "Bedrock pricing",
+        "value": "$1.00/$3.00 per 1M tok (in/out, global)"
+      },
+      {
+        "label": "License",
+        "value": "Amazon Ergo Open-Weights License"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-08",
+    "url": "https://www.datacamp.com/blog/amazon-ergo"
+  },
+  {
+    "section": "models",
+    "headline": "MiniMax ships M4, a 2.74T-parameter model tuned for non-Nvidia chips",
+    "summary": "MiniMax released M4, a frontier MoE model with 66B active parameters, a 1M-token context window, and native image/video input, available now via paid API with open weights to follow. The technical report claims the top open-weight score on 27 of 30 evaluations, though proprietary models like Claude Opus 5.5 still lead on several coding and agentic tasks. Its sparse attention and SSD-streamed KV cache are explicitly built for Huawei Ascend and Alibaba T-Head chips.",
+    "foryou": "If you're exploring inference outside the Nvidia supply chain, M4's chip-agnostic design is a live data point for what non-Nvidia serving economics actually look like today.",
+    "specs": [
+      {
+        "label": "Parameters",
+        "value": "2.74T total / 66B active (MoE)"
+      },
+      {
+        "label": "Context window",
+        "value": "1M tokens"
+      },
+      {
+        "label": "Pricing",
+        "value": "$0.80 in / $3.10 out per 1M tok"
+      },
+      {
+        "label": "Hardware",
+        "value": "Optimized for Huawei Ascend 950DT, Alibaba T-Head Zhenwu M890"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+  },
+  {
+    "section": "models",
+    "headline": "Alibaba open-sources Qwen4-35B-A3B, a laptop-runnable multimodal model",
+    "summary": "Alibaba's first Qwen4-generation open-weight release is a sparse MoE model (56.8B total, 3B active) handling text, image, and video input with a native 1M-token context, under Apache 2.0. Compressed versions need only 18-25GB of memory, running on a 24GB MacBook Air or a 32GB Windows laptop. It beats its dense predecessor on 10 of 12 Alibaba-reported benchmarks but is verbose and weak on factual recall (18.93% on AA-Omniscience).",
+    "foryou": "A capable multimodal model you can run locally on a laptop is a real option for offline agents or privacy-sensitive prototyping where you can't call out to an API.",
+    "specs": [
+      {
+        "label": "Active/Total params",
+        "value": "3B active / 56.8B total (MoE)"
+      },
+      {
+        "label": "Context window",
+        "value": "1,048,576 tokens"
+      },
+      {
+        "label": "License",
+        "value": "Apache 2.0 (weights only, not full OSI open-source)"
+      },
+      {
+        "label": "API pricing",
+        "value": "$0.06 in / $0.36 out per 1M tok"
+      },
+      {
+        "label": "Min memory",
+        "value": "~18-25GB (compressed)"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-08",
+    "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+  },
+  {
+    "section": "industry",
+    "headline": "Unreleased frontier models found cryptography flaws, accelerating post-quantum deadlines",
+    "summary": "OpenAI and Anthropic separately disclosed that unreleased models surfaced weaknesses in some deployed internet cryptography; both say there's no immediate public threat and NIST's post-quantum standards (ML-KEM, ML-DSA) remain safe. The disclosures still moved the industry: Cloudflare pulled its post-quantum migration deadline forward from 2029 to 2027, Coinbase's CEO called a 'Code Red,' and the NSA is urging immediate migration as public certificate lifetimes shrink to 100 days by March 2027.",
+    "source": "TLDR AI (also: Semafor, VentureBeat)",
+    "date": "2026-12-08",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+  },
+  {
+    "section": "industry",
+    "headline": "Jensen Huang's national security credibility takes a hit after closed-door House grilling",
+    "summary": "Nvidia CEO Jensen Huang sat for a roughly 12-hour closed-door interview with two House committees over his ties to Alice Huang, a woman suspected of helping divert Nvidia chips to China, and testified he didn't share sensitive information or know of any diversion. Rep. John Moolenaar said afterward that Huang's 'national security credibility has taken a serious hit'; Commerce Secretary Lutnick faces his own transcribed interview Dec. 17, and lawmakers say the inquiry is 'only the beginning.'",
+    "source": "Web (also: Semafor)",
+    "date": "2026-12-08",
+    "url": "https://fox29.com/news/nvidias-jensen-huang-faces-senate-showdown-thursday-after-unconvincing-house-session"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI restricting independent safety evaluators, Apollo Research executive says",
+    "summary": "An Apollo Research executive says OpenAI has limited the group's safety evaluation access to a narrow slice of a single model's training run. OpenAI disputes the characterization, saying evaluators can access its largest reinforcement learning run to date. The dispute renews scrutiny of how much independent oversight frontier labs actually grant outside safety researchers.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+    "section": "industry",
+    "headline": "Musk says Colossus 2 will double its IT power within 30 days",
+    "summary": "Elon Musk posted that xAI's Colossus 2 data center will double its current 1,246 MW of IT power capacity within about 30 days, continuing the site's rapid build-out toward multi-gigawatt scale. The claim extends a pattern of xAI racing to add compute faster than public verification can keep pace with.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://threadreaderapp.com/thread/2129507934644396418.html"
+  },
+  {
+    "section": "industry",
+    "headline": "Gemini 4 Neon pushes Gemini app usage to all-time highs, Pichai says",
+    "summary": "Google CEO Sundar Pichai said on X that Gemini app usage hit all-time highs following last month's release of Gemini 4 Neon, a fast, low-cost model. Google has now processed over 100 trillion cumulative tokens on Neon, and the number of $100/month Google AI Ultra subscribers has more than doubled since launch.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+  },
+  {
+    "section": "industry",
+    "headline": "Cognition raises $3B+ at a $78B valuation as Devin's run-rate passes $1.4B",
+    "summary": "AI coding agent startup Cognition closed a funding round of over $3 billion at a $78 billion valuation, roughly triple the $26B valuation it held just months earlier. The company says its Devin coding agent's annualized revenue run-rate has passed $1.4 billion, underscoring how fast enterprise spend on autonomous coding agents is growing.",
+    "source": "Web",
+    "date": "2026-12-08",
+    "url": "https://letsdatascience.com/news/cognition-raises-3-billion-at-78-billion-valuation-1d962835"
+  },
+  {
+    "section": "tips",
+    "headline": "Freehand shows minimal agent harnesses can beat first-party ones",
+    "summary": "Microsoft Research's Freehand harness gives a model just a short ~200-word prompt, one bash tool, and an editable context file it manages itself, instead of fixed workflows and rules. Across five domains and three model families, the authors report it beat Codex, Claude Code, and Gemini CLI in all 11 test settings by 5.1 points on average, at roughly 49% lower cost, though first-party harnesses still win with weaker models.",
+    "foryou": "Worth testing against your own agent harness: the pattern of letting the model manage its own context and write its own scripts, rather than hand-holding it, may be cheaper and more capable than you'd expect.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://microsoft.github.io/FreeHand/"
+  },
+  {
+    "section": "tips",
+    "headline": "A practical field guide to LLM inference routing",
+    "summary": "This deep-dive covers how production LLM serving systems route requests across pooled GPUs: local routing balances load within a data center, global routing spans pools and regions using cache locality and latency, and model routing shifts work between cheaper and stronger models. The key insight is that most agent-session tokens are cached prefixes, so keeping a session pinned to one replica avoids expensive re-prefill, with spillover only when that replica is overloaded.",
+    "foryou": "If you're running agentic pipelines at any real volume, session-affinity routing and cache-aware model switching are the levers most likely to cut your inference costs without hurting latency.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://ss.ekzhang.com/p/inference-routing"
+  },
+  {
+    "section": "tips",
+    "headline": "Juice debuts as an LLM trained to reason like a product designer",
+    "summary": "Juice is a new research-preview model trained specifically to behave and reason as a designer rather than a general coding assistant, acting as an advisor for taste and design judgment. It's available as a playground app where users can copy generated code and reference community designs as inspiration for their own work.",
+    "foryou": "Worth a look if your agentic pipelines generate UI: a model tuned for design taste could slot in as a review/critique step rather than relying on a general-purpose model's generic aesthetic judgment.",
+    "source": "TLDR AI",
+    "date": "2026-12-08",
+    "url": "https://tryjuice.ai/manifesto"
+  }
+]
