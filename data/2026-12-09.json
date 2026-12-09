@@ -1,0 +1,131 @@
+[
+  {
+    "section": "models",
+    "headline": "xAI teases Grok 4.8, a ~2.5T-parameter model on a rewritten C++ stack",
+    "summary": "Elon Musk says Grok 4.8 is a roughly 2.5 trillion-parameter model trained on a new C/C++ software stack after xAI dropped JAX and SGLang. A teaser image has fueled speculation about a December 9 release, though xAI hasn't confirmed a date, and Musk himself called it \"not yet incredible\" and said it trails Claude Opus 5.5.",
+    "foryou": "If 4.8 ships today, expect a volatile pricing/performance reshuffle in whatever Grok API tier you use for agent workloads — worth holding off on locking in token budgets until independent benchmarks land.",
+    "specs": [
+      { "label": "Parameters", "value": "~2.5T (per Musk, unconfirmed)" },
+      { "label": "Training stack", "value": "Custom C/C++ (replacing JAX + SGLang)" },
+      { "label": "Status", "value": "In RL/beta; release date unconfirmed by xAI" },
+      { "label": "Musk's own comparison", "value": "\"Not as good\" as Claude Opus 5.5 (as of Nov 10)" }
+    ],
+    "source": "TLDR AI (also: TestingCatalog)",
+    "date": "2026-12-09",
+    "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/"
+  },
+  {
+    "section": "models",
+    "headline": "OpenAI quietly routes some Codex users to an unannounced 'Astra Next' model",
+    "summary": "Testers report Codex sessions (and some ChatGPT sessions) that select GPT-6.2 Astra are being routed to a faster, unannounced successor nicknamed \"Astra Next\" (community guesses include GPT-6.3 Astra). Reported gains are 30-50% faster task completion driven mainly by token efficiency rather than raw tokens/sec, based on tester benchmarks rather than an OpenAI announcement.",
+    "foryou": "If you're running Codex in a cost-sensitive agent loop, this looks like a free efficiency bump worth re-benchmarking your pipeline against before you tune prompts around the old model's latency.",
+    "specs": [
+      { "label": "Speed vs GPT-6.2 Astra", "value": "30-50% faster completion (tester reports)" },
+      { "label": "Tokens/sec", "value": "Similar to GPT-6.2 Astra" },
+      { "label": "Official status", "value": "Unconfirmed by OpenAI" }
+    ],
+    "source": "TLDR AI (also: TestingCatalog)",
+    "date": "2026-12-09",
+    "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"
+  },
+  {
+    "section": "models",
+    "headline": "Cohere launches Transcribe 2 and a 450M-parameter Nano model, both open-weight",
+    "summary": "Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M parameters) as open-weight speech recognition models, adding word-level timestamps, automatic language detection, and verbatim/clean dictation modes. Cohere claims Transcribe 2 tops Hugging Face's OpenASR leaderboard among open models and beats ElevenLabs' Scribe v3.",
+    "foryou": "Nano is small enough to run on-device, making it a candidate for any agent pipeline that needs local, low-latency speech-to-text without round-tripping to an API.",
+    "specs": [
+      { "label": "Transcribe 2", "value": "2B parameters" },
+      { "label": "Transcribe 2 Nano", "value": "450M parameters, runs on consumer devices" },
+      { "label": "Benchmark claim", "value": "Top open model on Hugging Face OpenASR leaderboard" },
+      { "label": "License", "value": "Open-weight" }
+    ],
+    "source": "TLDR AI (also: TechCrunch)",
+    "date": "2026-12-09",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+    "section": "industry",
+    "headline": "SpaceX's Cursor is now Grok Build — and its Cloud Agents just went multiplayer",
+    "summary": "Following SpaceX's acquisition of Cursor and its Nov. 30 rebrand to Grok Build, the company made Cloud Agents multiplayer by default: teammates can mention @Build in Slack, GitHub, or Jira and steer a running agent together. The rewritten Agents Window claims 3x responsiveness, and Grok Build still supports Anthropic, Google, and open models despite the branding.",
+    "source": "TLDR AI (also: TechStartups)",
+    "date": "2026-12-09",
+    "url": "https://techstartups.com/2026/11/30/cursor-rebrands-as-grok-build-following-spacex-acquisition-unveils-3-10x-faster-ai-coding-platform-to-challenge-claude-code-and-codex/"
+  },
+  {
+    "section": "industry",
+    "headline": "DatologyAI raises $100M Series B at $1B valuation to sell AI training-data curation",
+    "summary": "Bain Capital Ventures and New Enterprise Associates co-led a $100M round for DatologyAI, valuing the 2023-founded startup at $1B. Its software selects and generates training data inside a customer's own cloud so companies can build their own models without sending data out.",
+    "source": "Web",
+    "date": "2026-12-09",
+    "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+  },
+  {
+    "section": "industry",
+    "headline": "AI-attributed layoffs jumped to ~21,000 in November, Challenger report finds",
+    "summary": "Challenger, Gray & Christmas attributed 20,992 of November's 75,321 announced U.S. layoffs to AI, up sharply from 1,265 in October. Procter & Gamble and Allstate were named among companies citing automation; a separate HR survey found 59% of leaders admit they sometimes overstate AI's role in cuts.",
+    "source": "Web",
+    "date": "2026-12-09",
+    "url": "https://cryptobriefing.com/us-companies-ai-layoffs-november-2026/"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI and Anthropic disclose AI-discovered cryptography weaknesses, push post-quantum timeline",
+    "summary": "Researchers at both labs separately found weaknesses in some of the math underlying internet cryptography, discovered with help from their most capable (and tightly access-restricted) models. They call it not an immediate public threat but say they \"strongly support\" accelerating the shift to post-quantum standards; Amazon, Apple, Google, Microsoft, and Meta issued a parallel statement backing the transition.",
+    "source": "Web",
+    "date": "2026-12-09",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "section": "industry",
+    "headline": "AWS and OpenAI deepen partnership: GPT-6 Cyber lands on Bedrock with $25M in credits",
+    "summary": "At re:Invent, Sam Altman and AWS CEO Matt Garman announced GPT-6 Cyber — OpenAI's vulnerability-finding model — is now available to vetted customers on Bedrock, with up to $25M in AWS credits ($50K per eligible customer, expiring March 2027) and jointly staffed engineering teams embedded at customer companies. JPMorgan's security team is already using it.",
+    "source": "Web",
+    "date": "2026-12-09",
+    "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+  },
+  {
+    "section": "tips",
+    "headline": "vLLM's 'Sleep' mode now frees the whole GPU for training, down to 3 MiB retained",
+    "summary": "vLLM, working with NVIDIA and Alibaba Cloud, cut the memory vLLM retains during sleep mode from 16,730 MiB to just 3 MiB, letting a training job reclaim nearly the entire GPU instead of restarting the inference process from scratch. That removes a major source of dead time when alternating between serving and training workloads on the same hardware.",
+    "foryou": "If you're round-tripping GPUs between inference and fine-tuning in your own pipeline, this closes one of the biggest sources of wasted wake-up time — worth checking if your vLLM version has it yet.",
+    "source": "TLDR AI",
+    "date": "2026-12-09",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"
+  },
+  {
+    "section": "tips",
+    "headline": "GitHub's Copilot Fusion tops the Coding Agent Index at a third of Claude Code's cost",
+    "summary": "Copilot Fusion automatically picks the model, workflow, and reasoning effort for each turn of a coding task. On its Max setting it ranks #1 on the Artificial Analysis Coding Agent Index, while costing roughly a third as much per task as Claude Code running Opus 5.5.",
+    "foryou": "Worth a head-to-head test against your current coding-agent setup — if the cost/quality gap holds up on your own tasks, it's a meaningful lever on agentic-pipeline spend.",
+    "source": "TLDR AI",
+    "date": "2026-12-09",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
+    "section": "tips",
+    "headline": "Meta open-sources Mini-Frontier-Lab, a benchmark for AI agents training models",
+    "summary": "Mini-Frontier-Lab is a 29-task benchmark testing whether AI agents can handle the full loop of training a language model, from data prep through serving. It's released as a GitHub repo rather than a paper, aimed at measuring agentic capability on real ML-engineering workflows.",
+    "foryou": "A useful stress test if you're building or evaluating an agent meant to automate parts of your own model-training pipeline rather than just coding tasks.",
+    "source": "TLDR AI",
+    "date": "2026-12-09",
+    "url": "https://github.com/facebookresearch/Mini-Frontier-Lab"
+  },
+  {
+    "section": "tips",
+    "headline": "Nine ways Qwen4 breaks determinism on a single rented GPU",
+    "summary": "A deep-dive investigation found Qwen4 produces inconsistent outputs at temperature 0 on identical inputs — including inconsistent summaries and article counts — traced to sparse-attention and block-order changes starting around token 2,052, plus floating-point path differences across expert routing. Quantization and prefix caching only partly fixed the non-determinism, and Chinese-language outputs showed the largest variance.",
+    "foryou": "If you depend on reproducible outputs for evals or regression testing, this is a concrete list of failure modes to check for before you trust temperature-0 runs as truly deterministic.",
+    "source": "TLDR AI",
+    "date": "2026-12-09",
+    "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did"
+  },
+  {
+    "section": "tips",
+    "headline": "'Interoperable context': the case for portable agent memory across MCP, AGENTS.md, and Agent Skills",
+    "summary": "A piece arguing customers should be able to carry their context — memory, instructions, skills — across whichever AI tools they choose, rather than being locked into one vendor's format. It points to growing adoption of MCP, AGENTS.md, Agent Skills, and Agent Plugins as early proof the idea is both possible and already happening.",
+    "foryou": "Worth reading if you're designing how your own agent stack stores and shares context — standardizing on these formats now could save a painful migration later.",
+    "source": "TLDR AI",
+    "date": "2026-12-09",
+    "url": "https://interoperable-context.org/letter"
+  }
+]
