@@ -1,0 +1,192 @@
+[
+  {
+    "section": "models",
+    "headline": "Midjourney V9 Adds Live Preview and a Thinking Mode",
+    "summary": "Midjourney's V9 image models now preview the image as you type and offer a \"thinking mode\" for longer, more complex prompts. The release also adds a 4K upscaler, a new image-editing model, and improved typography rendering.",
+    "foryou": "Live preview while typing changes the prompt-iteration loop — fewer blind generations before you get the composition right, which matters most when you're burning credits on expensive renders.",
+    "specs": [
+      {
+        "label": "New features",
+        "value": "Live preview, thinking mode, 4K upscaler, new editing model, improved typography"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-11"
+  },
+  {
+    "section": "models",
+    "headline": "Ideogram 4.6 Dev Brings Open-Weight Precision Image Editing",
+    "summary": "Ideogram released 4.6 Dev, an open-source image-editing model that lets users describe a change in plain language while it keeps the rest of the image untouched. The weights are downloadable and can run on local hardware, enabling precise regional edits outside Ideogram's own app.",
+    "foryou": "A self-hostable alternative to API-only editors — worth benchmarking against your current regional-edit stack (Ideogram's own API, Firefly) before committing to a closed service.",
+    "specs": [
+      {
+        "label": "License",
+        "value": "Open-weight, downloadable"
+      },
+      {
+        "label": "Hardware",
+        "value": "Runs on local hardware"
+      },
+      {
+        "label": "Capability",
+        "value": "Localized edits that preserve the rest of the image"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-11",
+    "url": "https://ideogram.ai/models/4.6-dev"
+  },
+  {
+    "section": "models",
+    "headline": "Black Forest Labs Ships FLUX 3.1 Video, Mixing Images, Clips and Audio",
+    "summary": "FLUX 3.1 Video, Black Forest Labs' latest generative video model, turns a mix of input images, video clips and audio into a single new video with synchronized sound. It builds on FLUX 3 Video's general-availability launch, which BFL has positioned as priced well below Google's Veo 3.1.",
+    "foryou": "Multimodal input (image + clip + audio in, one video out) is the piece most video generators still lack — worth testing against Veo 3.1 and Seedance 2.0 on cost per second if you're prototyping content-generation workflows.",
+    "specs": [
+      {
+        "label": "Input",
+        "value": "Images, video clips, and audio"
+      },
+      {
+        "label": "Output",
+        "value": "Video with synchronized audio"
+      },
+      {
+        "label": "Positioning",
+        "value": "Priced below Google Veo 3.1, per BFL"
+      }
+    ],
+    "source": "TLDR AI (also: VentureBeat)",
+    "date": "2026-12-11",
+    "url": "https://bfl.ai/blog/flux-3-1-video"
+  },
+  {
+    "section": "models",
+    "headline": "AI Models Help Physicists Make Progress on the Yang-Mills Millennium Problem",
+    "summary": "Researchers used internal models from OpenAI and Anthropic to build more rigorous mathematical constructions within Yang-Mills quantum field theory, one of the seven Clay Millennium Prize problems. The full problem — proving a mass gap exists — remains unsolved, but the work suggests the standard formulation of quantum field theory is on the right track and that AI-assisted proof search can handle pieces of frontier-level math.",
+    "foryou": "A live data point on how far LLM-assisted theorem proving has come on genuinely open problems, not toy benchmarks — the model-assisted-construction-plus-human-verification workflow here is worth studying if you're exploring AI for formal math or research tooling.",
+    "specs": [
+      {
+        "label": "Problem",
+        "value": "Yang-Mills existence and mass gap (Clay Millennium Prize)"
+      },
+      {
+        "label": "Models used",
+        "value": "Internal OpenAI and Anthropic models"
+      },
+      {
+        "label": "Status",
+        "value": "Partial progress; full problem still unsolved"
+      }
+    ],
+    "source": "TLDR AI (also: Quanta Magazine)",
+    "date": "2026-12-11",
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+  },
+  {
+    "section": "models",
+    "headline": "Claude Fable 5.2 Flags a Dwarf-Planet Candidate in Public Telescope Data",
+    "summary": "A researcher new to planet-hunting asked Claude Fable 5.2 to search public telescope data for signs of the hypothetical Planet Nine. In under five hours, the model surfaced a bright dwarf-planet candidate beyond Neptune, now being followed up by astronomers.",
+    "foryou": "A five-hour, non-expert-directed search of messy public data turning up a plausible real find is a strong signal for how far autonomous research agents have come — a template worth copying in any domain with messy public datasets and clear verification criteria.",
+    "specs": [
+      {
+        "label": "Model",
+        "value": "Claude Fable 5.2"
+      },
+      {
+        "label": "Task time",
+        "value": "Under 5 hours"
+      },
+      {
+        "label": "Data source",
+        "value": "Public telescope data"
+      }
+    ],
+    "source": "TLDR AI (also: Anthropic)",
+    "date": "2026-12-11",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Launches Explore for Sharing Claude-Built Tools at Work",
+    "summary": "Anthropic introduced Explore, a page for discovering tools, dashboards, calculators and task trackers that colleagues have built with Claude. Team and Enterprise customers get their own Explore page, and Ultra subscribers can claim a username ahead of general rollout.",
+    "source": "TLDR AI (also: 9to5mac)",
+    "date": "2026-12-11",
+    "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+  },
+  {
+    "section": "industry",
+    "headline": "Google Expands Its Gemini Business Agent Worldwide",
+    "summary": "Google is rolling out its Gemini agent for business globally, with the agent now working directly inside Workspace apps like Gmail and Sheets rather than as a separate interface.",
+    "source": "TLDR AI (also: Google)",
+    "date": "2026-12-11",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+  },
+  {
+    "section": "industry",
+    "headline": "EU Report Maps Manipulation Risks From AI Models",
+    "summary": "A new European Commission report, \"Evaluating AI Models for Harmful Manipulation,\" lays out ten scenarios where AI systems could be misused to manipulate people, including fostering emotional dependency and shifting political attitudes.",
+    "source": "TLDR AI (also: European Commission)",
+    "date": "2026-12-11",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+  },
+  {
+    "section": "industry",
+    "headline": "Open-Weight Models Now Account for 70% of Tokens, Up From 4%",
+    "summary": "A new \"State of AI Usage in 2026\" report finds open-weight models' share of tokens processed jumped from 4% to 70% over the year, even as the three US frontier labs still capture half of all requests. Coding agents now generate most of the tokens sent, and 88% of input tokens are cache reads.",
+    "source": "TLDR AI (also: LLM Gateway)",
+    "date": "2026-12-11",
+    "url": "https://llmgateway.io/blog/state-of-ai-usage-2026"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia's Board Weighs Its Future With — or Without — Jensen Huang",
+    "summary": "Nvidia's board is reportedly considering sweeping changes, including expanding or replacing directors, amid criticism of its handling of Huang's brief ouster, reinstatement, and a reported extramarital-affair scandal. Succession questions now hang over the world's most valuable chipmaker heading into 2027.",
+    "source": "Semafor (also: Al Jazeera)",
+    "date": "2026-12-11",
+    "url": "https://www.aljazeera.com/news/2026/11/12/nvidia-board-weighs-jensen-huangs-future-can-it-remove-its-founder"
+  },
+  {
+    "section": "industry",
+    "headline": "Big Banks Push Back on Unrestricted AI Agent Access to Accounts",
+    "summary": "Major banks are restricting how much free rein customer-directed AI agents get, with one of banking's most powerful lobbying groups setting out principles for when and how agents should be granted account access. The pushback reflects fraud, liability and security concerns as agentic shopping and banking tools spread.",
+    "source": "Semafor",
+    "date": "2026-12-11",
+    "url": "https://semafor.com/s/j4bhui9afs"
+  },
+  {
+    "section": "tips",
+    "headline": "Why 1M Tokens Has Become the Context-Window Ceiling",
+    "summary": "A deep-dive argues the context window has plateaued near 1 million tokens for almost three years because of three compounding limits: memory, compute cost, and output quality. Bigger windows let agents work longer before losing context, but also raise the odds of security issues and task drift.",
+    "foryou": "If your agent pipelines keep hitting context limits, the fix isn't a bigger window — it's better context curation and retrieval, since quality degrades well before you hit the token ceiling anyway.",
+    "source": "TLDR AI",
+    "date": "2026-12-11",
+    "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"
+  },
+  {
+    "section": "tips",
+    "headline": "recall-eval Benchmarks Whether an Agent's Memory Tool Actually Works",
+    "summary": "Hugging Face released recall-eval, a 676-question benchmark built from real coding-agent sessions that tests whether a memory tool can retrieve the right answer later in a conversation. It ships with a scorer and a baseline memory implementation to compare against.",
+    "foryou": "If you're building or evaluating a memory layer for your own agents, this gives you a concrete, realistic baseline instead of guessing whether your retrieval setup actually works on real sessions.",
+    "source": "TLDR AI",
+    "date": "2026-12-11",
+    "url": "https://huggingface.co/blog/recall-eval"
+  },
+  {
+    "section": "tips",
+    "headline": "MiniMax Code Claims Claude Code-Level Quality at 57% Fewer Tokens",
+    "summary": "MiniMax released MCODE v0.8.5, an open-source coding agent with a terminal interface, local runtime, and TypeScript/Python SDKs. It uses a three-layer efficiency model targeting token use, attention and leverage, and claims quality comparable to Claude Code while using 57% fewer tokens.",
+    "foryou": "Worth a side-by-side run on your own repo: if the token-efficiency claim holds up on real tasks rather than just their benchmarks, it's a meaningfully cheaper option for high-volume coding-agent workloads.",
+    "source": "TLDR AI",
+    "date": "2026-12-11",
+    "url": "https://github.com/MiniMax-AI/minimax-code#technical-report"
+  },
+  {
+    "section": "tips",
+    "headline": "Tinker Serving Exits Beta With Support for Seven Open Models",
+    "summary": "Thinking Machines' Tinker Serving is now in public beta, offering hosted inference for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen3.8-27B and Qwen4-35B-A3B.",
+    "foryou": "One more serving provider to benchmark on latency and price per token against Together, Fireworks and Baseten before you commit to hosting an open-weight model.",
+    "source": "TLDR AI",
+    "date": "2026-12-11",
+    "url": "https://thinkingmachines.ai/news/tinker-serving/"
+  }
+]
