@@ -1,0 +1,202 @@
+[
+  {
+    "section": "models",
+    "headline": "OpenAI Ships GPT-6.3 Astra With Persistent Mode and Native Audio/Video",
+    "summary": "OpenAI released GPT-6.3 Astra on December 11, less than a month after GPT-6.2 Astra, adding a persistent mode in Codex and the Responses API that can stay on one task for over a day, plus native audio and video understanding. On Terminal-Bench 4.1 it scores 67.3% versus 65.8% for Claude Opus 5.5 and Claude Fable 5.2 and 61.2% for Gemini 4 Neon, which OpenAI says it hits at roughly one-tenth Fable's cost per task. API pricing is unchanged, but usage limits for Plus, Pro and Business users are now 3x the previous model's.",
+    "foryou": "The persistent-mode benchmark (stay on one task for 24+ hours) is worth testing directly against your own long-horizon agent runs before you assume Astra beats a well-tuned Opus 5.5 harness at the same job.",
+    "specs": [
+      {
+        "label": "Terminal-Bench 4.1",
+        "value": "67.3% (vs 65.8% Opus 5.5 / Fable 5.2, 61.2% Gemini 4 Neon)"
+      },
+      {
+        "label": "Cost per Terminal-Bench task",
+        "value": "~1/10th of Claude Fable 5.2, per OpenAI"
+      },
+      {
+        "label": "Vals Code Migration",
+        "value": "89.6%"
+      },
+      {
+        "label": "API pricing",
+        "value": "$8.00 / $40.00 per 1M input/output tokens (unchanged); cached input $0.40"
+      },
+      {
+        "label": "Usage limits",
+        "value": "3x GPT-6.2 Astra for Plus, Pro, Business"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  },
+  {
+    "section": "models",
+    "headline": "Google's Nano Banana 3 Brings Layer-Level Precision to Image Editing",
+    "summary": "Google rolled out Nano Banana 3 globally on December 8, an image model that can isolate a single object for editing, split a flat image into background/object/text layers, and output fully editable SVGs with shifting shadows via the API or Google Flow. It renders natively at 1K/2K with upscaling to 4K/8K, and every output carries a SynthID watermark and C2PA credentials. It's rolling into the Gemini app, Search, Workspace, Google Ads, and creative tools including Adobe, Figma Weave and Unreal Engine integrations.",
+    "foryou": "The SVG-with-editable-text output and brand-style-reference control are the parts worth building a pipeline around; the object-isolation editing is the headline feature but is the part competitors will catch up on fastest.",
+    "specs": [
+      {
+        "label": "Native resolution",
+        "value": "1K / 2K, upscalable to 4K / 8K"
+      },
+      {
+        "label": "Output formats",
+        "value": "Raster + fully editable SVG (API, Google Flow)"
+      },
+      {
+        "label": "Provenance",
+        "value": "SynthID watermark + C2PA Content Credentials on every image"
+      },
+      {
+        "label": "Availability",
+        "value": "Gemini app, Search, AI Studio, Gemini API (paid tier), Antigravity, Workspace"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+    "section": "models",
+    "headline": "Claude Duet Leaves Preview, Expands to 150+ Countries",
+    "summary": "Anthropic's proactive work agent Claude Duet exited research preview on December 10 and dropped its waitlist for Pro, Max, Ultra and Team subscribers in over 150 countries (the EEA, UK and Switzerland are still excluded). Duet runs on its own cloud computer so it keeps working without the user's device staying on, now completes more steps before returning work for review, and asks for approval about a third less often than in preview. Users can set standing permissions for routine actions like posting in a Slack channel, while higher-risk actions such as payments still require explicit approval.",
+    "foryou": "The standing-permissions model (approve categories of low-risk actions once, keep a hard gate on payments/deletions) is a cleaner approval pattern than most custom agent harnesses implement from scratch — worth stealing even if you don't run Duet itself.",
+    "specs": [
+      {
+        "label": "Availability",
+        "value": "150+ countries; iOS, Android, Mac, web; EEA/UK/Switzerland pending"
+      },
+      {
+        "label": "Approval rate",
+        "value": "~1/3 fewer approval prompts than in research preview"
+      },
+      {
+        "label": "Runtime",
+        "value": "Own cloud compute; can launch Claude Code sessions"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries"
+  },
+  {
+    "section": "models",
+    "headline": "UK AISI: Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on Cyber Ranges",
+    "summary": "The UK AI Security Institute found Moonshot AI's open-weight Kimi K3.1 Pro performs comparably to Anthropic's Claude Mythos 5 across three simulated network-attack ranges, the first open-weight model to reach that tier. On the 23-step 'Doing Life' corporate-network test, Kimi solved it end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5; neither model cracked the hardest 'Zero Energy' range in 12 tries. Kimi refused no tasks and needed no jailbreaking, with solves costing about $42 in API fees on average; Mythos 5 was tested with its safeguards disabled.",
+    "foryou": "AISI now puts the open-weight-to-frontier capability gap at 4-7 months, down from 6-10 in 2025 — if your threat model assumes frontier-only offensive capability, that assumption now has a much shorter shelf life.",
+    "specs": [
+      {
+        "label": "Doing Life (23-step network)",
+        "value": "Kimi 3/10 solves vs Mythos 5 2/10"
+      },
+      {
+        "label": "Zero Energy (hardest range)",
+        "value": "Neither model solved in 12 attempts"
+      },
+      {
+        "label": "Avg. cost per Doing Life solve",
+        "value": "~$42 in API fees (Kimi)"
+      },
+      {
+        "label": "Open-weight/frontier gap",
+        "value": "4-7 months (AISI estimate, down from 6-10 months in 2025)"
+      }
+    ],
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia Overhauls Overseas Chip Sales to Curb China Diversion",
+    "summary": "Jensen Huang told a closed-door House Intelligence Committee hearing on December 10 that Nvidia will stop selling chips outright to regional cloud providers outside the US; instead it will supply complete systems and retain ownership for their full useful life, giving it visibility into location and users. Huang said the policy would have flagged the Megaspeed smuggling case, where a Chinese businessman was indicted days earlier for allegedly routing Nvidia servers to China via front companies. Huang also apologized for an affair with a former Megaspeed executive with alleged ties to Chinese intelligence, and Nvidia's own filing flags potential 'material' fines from multiple federal investigations.",
+    "source": "Web (also: Semafor)",
+    "date": "2026-12-14",
+    "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+  },
+  {
+    "section": "industry",
+    "headline": "Bipartisan TRACE Act Would Force ID Checks on Open-Weight AI Downloads",
+    "summary": "Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the TRACE Act, which would require hosting platforms like Hugging Face and GitHub to verify and register anyone uploading or downloading covered models from 'countries of concern' (China, Iran, North Korea) or frontier models exceeding Commerce Department capability limits. Platforms that skip verification face fines up to $50,000; individual violators face up to $10,000. The bill follows an FBI warning that open-source frameworks like ARTEX are being used to automate cheap, fast intrusion campaigns — one two-week campaign reportedly cost attackers just $700 in model usage.",
+    "source": "Web (also: Semafor)",
+    "date": "2026-12-14",
+    "url": "https://www.androidheadlines.com/2026/12/open-source-ai-models-real-name-id-checks-bill.html"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Raises Automated AI R&D Risk to 'Uncertain' Ahead of Model 7",
+    "summary": "Anthropic updated its Risk Report on December 11, moving its automated-AI-R&D risk rating from 'low' to 'uncertain' following internal evaluations of its unreleased Model 7 and other recent models showing rapid gains in AI-driven research capability. Misalignment risk in high-stakes settings was separately raised from 'very low' to 'low.' Independent evaluator METR reviewed the assessment in October and agreed misalignment risk is low, while flagging weaknesses in the monitoring proxies Anthropic uses to track it.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://cryptobriefing.com/anthropic-raises-misalignment-risk-low/"
+  },
+  {
+    "section": "industry",
+    "headline": "New York Times Sues SpaceX's Grok Unit, Seeks Destruction of Models",
+    "summary": "The New York Times filed suit against SpaceX Super Intelligence LLC (formerly xAI) on December 7 in the Northern District of California, alleging Grok was trained on millions of Times articles without permission and can reproduce some of them verbatim, including by fetching paywalled Times, Athletic and Wirecutter content in real time. Beyond damages, the suit seeks a permanent injunction and destruction of 'all Grok or other LLM models and training sets that incorporate Times Works' — a remedy far more aggressive than the damages-only asks in most AI copyright suits to date.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://ppc.land/new-york-times-sues-spacexs-ai-unit-seeks-destruction-of-grok-models/"
+  },
+  {
+    "section": "industry",
+    "headline": "Meta Shuts Outside AI Assistants Out of WhatsApp Starting Today",
+    "summary": "Meta's WhatsApp Business API now bars general-purpose AI assistants, effective December 14, after telegraphing the policy since late 2025. Independent agent startups such as Instinct are being cut off in most markets (Instinct keeps access in Europe, Brazil and Turkey for now), while Meta's own Muse agent remains free to operate on the platform. With 3.64 billion daily WhatsApp users as of Q3, the move hands Meta's own agent a large distribution advantage over third-party competitors just as it's expanding Muse into Facebook and Messenger.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://247wallst.com/investing/2026/12/11/meta-is-closing-whatsapp-to-outside-ai-assistants-who-loses-and-what-meta-gains/"
+  },
+  {
+    "section": "industry",
+    "headline": "Meta's Muse Agent Plugs Into 7 More Workplace Tools",
+    "summary": "Meta added seven new business-tool integrations to Muse, its small-business AI agent, including Adobe and HubSpot, on top of the 15 it launched with in September — part of a push to get Muse handling more of a small owner's daily operations. Subscriptions are currently Meta's only monetization for Muse, which is compute-intensive; Meta has signaled it will try merchant fees and hasn't ruled out in-chat ads, a notable shift from its usual build-engagement-first playbook.",
+    "source": "Semafor (also: TechCrunch)",
+    "date": "2026-12-14",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  {
+    "section": "industry",
+    "headline": "Microsoft's Brad Smith Calls for Legal Limits on 'Dangerous' AI",
+    "summary": "In a ~5,000-word post on December 8, Microsoft President Brad Smith called for Congress to pass bipartisan AI safety legislation in the first half of 2027, proposing legal authority for governments to halt release of dangerous models, limits on private use of encryption-breaking AI tools, and caps on letting the most advanced systems use unlimited compute to self-improve without human oversight. He compared it to nuclear power, where private firms generate electricity but can't possess submarine-grade fuel. The post followed a joint industry statement on encryption and OpenAI/Anthropic both reporting cryptographic weaknesses surfaced by unreleased internal models.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://fortune.com/2026/12/09/microsoft-brad-smith-ai-safety-regulation-nuclear-power-private-companies/"
+  },
+  {
+    "section": "tips",
+    "headline": "Microsoft's Freehand Strips Agent Harnesses Down to One Bash Tool",
+    "summary": "Freehand, an MIT-licensed harness from Microsoft Research's AgentOpt series, gives the model a ~200-word runtime description, a single bash tool to build whatever scripts it needs, and a per-turn 'meter' showing its own context size, cost and elapsed time — no fixed compaction thresholds or preset workflows. The authors report it beat first-party harnesses on cost and score across 11 settings spanning five benchmarks and three frontier model families, arguing (per the 'Bitter Lesson') that scaffolding built for weaker models constrains frontier ones. It has no sandbox, so untrusted use needs a container or VM.",
+    "foryou": "This is a direct, testable challenge to the assumption that more harness scaffolding is always better — worth a side-by-side run against your current harness on a frontier model before you add the next layer of guardrails.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://www.everydev.ai/tools/freehand"
+  },
+  {
+    "section": "tips",
+    "headline": "Superserve Gives Long-Running Agents Pausable, Forkable MicroVMs",
+    "summary": "Superserve provides Firecracker microVM sandboxes (full kernel per sandbox, not shared-kernel containers) that can run Claude Code, Codex, or a custom agent loop for days or weeks, controlled via TypeScript/Python SDKs, a CLI, an MCP server, or REST API. Sandboxes can be paused (keeping files, packages and state), resumed later, or forked from a saved snapshot to try a different path — with pricing from $20/month for individual developers up to custom enterprise/BYOC tiers.",
+    "foryou": "The fork-from-snapshot feature is the real unlock for agent eval work: it lets you branch a long-running agent at a decision point and compare outcomes without re-running the expensive setup each time.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://www.everydev.ai/tools/superserve"
+  },
+  {
+    "section": "tips",
+    "headline": "keypaste Makes Agents Request Secrets One Field at a Time",
+    "summary": "keypaste is an open-source (AGPL-3.0) secrets manager built on the standard KDBX 4 vault format (openable in KeePassXC) with a bridge that lets AI agents request a specific credential field with a stated reason, rather than handing over the whole vault. Each request surfaces an Allow-once/Deny/Always-allow prompt, unanswered prompts expire in 45 seconds releasing nothing, and every decision is written to a tamper-evident activity log before the value is released — though once released, the value still reaches the model provider.",
+    "foryou": "The per-field, reason-logged approval pattern is worth adopting even without this specific tool: least-privilege secrets access for agents is a solved problem now, not a research question.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://www.everydev.ai/tools/keypaste"
+  },
+  {
+    "section": "tips",
+    "headline": "Switch AI Puts Human and Agent Teammates in the Same Slack Channel",
+    "summary": "Switch AI, from SandboxAQ, turns Slack, Teams or Discord channels into shared 'rooms' where people and bring-your-own agents (Claude Code, Codex, Cursor, OpenCode) work with shared context and connectors to GitHub, Jira, Linear and others. Admins control which people can talk to which agent in which room and which connectors are enabled; the core server is source-available (Apache 2.0 with a Commons Clause barring resale or hosted-service offerings) with a hosted Switch Cloud beta.",
+    "foryou": "If your team's agent usage is currently scattered across individual chat windows, the shared-room model is a cleaner way to get visibility into what agents are actually doing without building your own audit layer.",
+    "source": "Web",
+    "date": "2026-12-14",
+    "url": "https://www.everydev.ai/tools/switch-ai"
+  }
+]
