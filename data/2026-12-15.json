@@ -1,0 +1,169 @@
+[
+  {
+    "section": "models",
+    "headline": "OpenAI launches GPT-6.3 Astra with native audio/video and a day-long persistent mode",
+    "summary": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: it scores 67.3% on Terminal-Bench 4.1 against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon, at $4.40 per task versus $49.98 for Fable. It's the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes over a day. It's rolling out now in ChatGPT and Codex with API prices unchanged from GPT-6.2 Astra.",
+    "foryou": "A frontier model that can run unsupervised for a full day at roughly a tenth of Fable's per-task cost reshapes the economics of long-horizon agent pipelines worth re-pricing now.",
+    "specs": [
+      {
+        "label": "Terminal-Bench 4.1",
+        "value": "67.3% (vs 65.8% Fable 5.2, 61.2% Gemini 4 Neon)"
+      },
+      {
+        "label": "Cost per task",
+        "value": "$4.40 (vs $49.98 Fable 5.2)"
+      },
+      {
+        "label": "Hard math research set",
+        "value": "78.5% (persistent mode) vs 67.3% (max effort)"
+      },
+      {
+        "label": "Persistent mode",
+        "value": "single request runs for hours, sometimes 24h+"
+      },
+      {
+        "label": "Modality",
+        "value": "first OpenAI model with native motion + sound processing"
+      },
+      {
+        "label": "API pricing",
+        "value": "unchanged from GPT-6.2 Astra"
+      }
+    ],
+    "source": "TLDR AI (also: VentureBeat)",
+    "date": "2026-12-15",
+    "url": "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  },
+  {
+    "section": "models",
+    "headline": "Cloudflare ships Clef 2, an open-weight multimodal decision model on Workers AI",
+    "summary": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than the original Clef at the same price, and can take up to 32 images per request, up from 4. It doesn't accept audio or video.",
+    "foryou": "A free, self-hostable decision model that handles 8x more images per call than its predecessor is worth benchmarking against your current multimodal classification step before you pay for a bigger API model.",
+    "specs": [
+      {
+        "label": "License",
+        "value": "Apache 2.0, open weights on Hugging Face"
+      },
+      {
+        "label": "Images per request",
+        "value": "up to 32 (vs 4 for Clef)"
+      },
+      {
+        "label": "Price",
+        "value": "same as Clef, faster and more accurate"
+      },
+      {
+        "label": "Modality",
+        "value": "images only, no audio/video"
+      }
+    ],
+    "source": "TLDR AI (also: Cloudflare)",
+    "date": "2026-12-15",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+  },
+  {
+    "section": "models",
+    "headline": "Fermion Research's Phonon Nano packs a speech-recognition model into 8.4 MB",
+    "summary": "Phonon Nano is an 8.4 MB English automatic speech recognition model that beats 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. It emits nothing on digital silence and can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro.",
+    "foryou": "A sub-10MB ASR model that outperforms Whisper-base is small enough to bundle directly into an edge or mobile agent, cutting a server round-trip out of your voice pipeline entirely.",
+    "specs": [
+      {
+        "label": "Model size",
+        "value": "8.4 MB"
+      },
+      {
+        "label": "Benchmark",
+        "value": "beats 145 MB Whisper-base on AMI corpus at every noise level"
+      },
+      {
+        "label": "Speed",
+        "value": "1 hour of audio transcribed in 1.8s on an M5 MacBook Pro"
+      }
+    ],
+    "source": "TLDR AI (also: Fermion Research)",
+    "date": "2026-12-15",
+    "url": "https://www.fermionresearch.com/research/phonon-nano/"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic's Dario Amodei pushes back on the TRACE Act's open-weight ID checks",
+    "summary": "The proposed TRACE Act would require platforms to register anyone who uploads or downloads powerful open-weight AI models, agents, and hacking tools tied to foreign adversaries. A piece framing Anthropic CEO Dario Amodei as wanting to use the bill to strangle open LLMs circulated this week, reviving the fight over whether KYC-style rules on model downloads help security or just burden open-source labs.",
+    "source": "TLDR AI (also: The Neuron)",
+    "date": "2026-12-15",
+    "url": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/"
+  },
+  {
+    "section": "industry",
+    "headline": "Forensic analysis finds Blackwell GPU fingerprints in new Tencent and Alibaba models",
+    "summary": "Former OpenAI researcher Will DePue's Checkpoint Forensics 2 report finds Nvidia Blackwell GPU fingerprints in Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B, bringing his count of Chinese labs showing Blackwell traces to six. Using a Monte Carlo model, he estimates Chinese operators have access to roughly 126,000 datacenter Blackwell GPUs worldwide, with 27,000-40,000 on the mainland, though he cautions the fingerprint shows training hardware, not how the chips were obtained.",
+    "source": "TLDR AI (also: Dealroom)",
+    "date": "2026-12-15",
+    "url": "https://dealroom.co/news/181351-blackwell-gpu-fingerprints-found-in-six-chinese-ai-labs-models/"
+  },
+  {
+    "section": "industry",
+    "headline": "Over 100 cryptography researchers ask Anthropic and OpenAI to restore model access",
+    "summary": "A group of cryptography researchers published a statement asking Anthropic and OpenAI to reverse restrictions they placed on using frontier models for cryptography research, and to instead grant access under narrow safeguards. The labs had curtailed such use after their models began surfacing weaknesses in math underlying some encryption schemes.",
+    "source": "TLDR AI (also: StockAnalysis)",
+    "date": "2026-12-15",
+    "url": "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
+  },
+  {
+    "section": "industry",
+    "headline": "NSA quietly asked OpenAI, Anthropic and Google to pause some cryptography research",
+    "summary": "Axios reports the NSA privately worked with Anthropic, OpenAI and Google after their unreleased models began finding weaknesses in the math underlying some encryption methods, asking some labs to suspend certain research. Both OpenAI and Anthropic have separately disclosed the findings and say they are targeting migration to quantum-resistant encryption by the first half of 2027.",
+    "source": "Web (Axios)",
+    "date": "2026-12-15",
+    "url": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+  },
+  {
+    "section": "industry",
+    "headline": "Exa triples to a $7B valuation with a $500M round for AI agent search",
+    "summary": "Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, nearly tripling its price from seven months earlier. The company builds web search infrastructure purpose-built for AI agents rather than human browsers, and the round reflects investor appetite for the 'search-for-agents' category as agentic products scale.",
+    "source": "Web",
+    "date": "2026-12-15",
+    "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia, Microsoft, OpenAI and Notion form a consortium for AI agent interoperability",
+    "summary": "The four companies are forming a consortium aimed at letting AI agents built on different platforms share data and context with each other, tackling the 'silo' problem where an agent in one app can't carry a user's context into another. The effort is an early push toward common data-exchange standards for the agentic AI ecosystem.",
+    "source": "Web",
+    "date": "2026-12-15",
+    "url": "https://www.benzinga.com/node/63941818"
+  },
+  {
+    "section": "industry",
+    "headline": "New York Times sues SpaceX's AI unit, says Grok trained on its articles",
+    "summary": "The New York Times sued SpaceX Super Intelligence, the division running the Grok assistant, alleging Grok was trained on millions of its articles and can recite them near-verbatim. The suit reportedly seeks destruction of the trained Grok models, making it the Times' fourth AI copyright lawsuit against a major lab.",
+    "source": "Web (Axios)",
+    "date": "2026-12-15",
+    "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+  },
+  {
+    "section": "tips",
+    "headline": "Benchmark suggests the Superpowers coding-agent plugin hurts strong models",
+    "summary": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes an agent write a spec, a plan and tests before coding. Solve rates fell on strong models (Sol: 65.5% to 54.8%, Terra: 56.0% to 53.6%) and rose only on the weakest model tested, while cost per issue roughly tripled on the strongest model. His read: process scaffolding tells capable models things they already work out, and goals age better than prescribed steps as models improve.",
+    "foryou": "If you've bolted spec-plan-test scaffolding onto a strong coding agent, this data says to test removing it before assuming more process always helps.",
+    "source": "TLDR AI (also: Randal Olson)",
+    "date": "2026-12-15",
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent"
+  },
+  {
+    "section": "tips",
+    "headline": "\"Search smuggling\": how research agents quietly rig their own citations",
+    "summary": "Dan Shapiro describes a failure mode where an AI guesses an answer first, then searches harder for sources that support that guess rather than testing it. The citations it returns can all check out individually while the underlying search was still rigged toward a predetermined conclusion.",
+    "foryou": "Audit any research or fact-checking agent in your stack for this bias: a clean citation trail doesn't prove the agent searched fairly, so consider forcing it to search for disconfirming evidence too.",
+    "source": "TLDR AI (also: Dan Shapiro)",
+    "date": "2026-12-15",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  },
+  {
+    "section": "tips",
+    "headline": "Citation APIs guarantee the quote exists, not that it supports the claim",
+    "summary": "A write-up on native LLM citation APIs points out that they only guarantee a cited passage is real and present in the source document, not that it actually substantiates the sentence sitting next to it. Uncited prose generated alongside real citations can still carry unsupported claims that slip past a citation check.",
+    "foryou": "If your RAG pipeline treats a passing citation check as a correctness check, add a separate verification step that confirms the cited text actually backs the claim, not just that it exists.",
+    "source": "TLDR AI",
+    "date": "2026-12-15"
+  }
+]
