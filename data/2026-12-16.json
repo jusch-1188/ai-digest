@@ -1,0 +1,173 @@
+[
+  {
+    "section": "models",
+    "headline": "OpenAI Launches Skydive, a 10x-Faster Computer-Use Agent for Mac",
+    "summary": "OpenAI's new Skydive feature lets ChatGPT see a Mac's screen and operate its apps in real time from spoken or typed requests. It runs over 10 times faster than ChatGPT's existing computer-use feature and is rolling out now to Pro and Business Premium users.",
+    "foryou": "If you've been avoiding computer-use agents because they're too slow to be practical, Skydive's 10x speed jump is worth a second look for Mac-based workflows.",
+    "specs": [
+      {
+        "label": "Speed",
+        "value": "10x faster than prior computer-use feature"
+      },
+      {
+        "label": "Availability",
+        "value": "ChatGPT Pro and Business Premium (macOS)"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+    "section": "models",
+    "headline": "Google Launches a New Gemini Agent for Gmail, Calendar, and the Web",
+    "summary": "Google's new Gemini agent handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes and can call businesses on your behalf. It's free in the US, Canada, Australia, and South Korea.",
+    "foryou": "Worth a quick test as a baseline before you build a custom scheduling/triage agent -- Google is shipping this exact use case for free.",
+    "specs": [
+      {
+        "label": "Scope",
+        "value": "Gmail, Calendar, web browsing, phone calls"
+      },
+      {
+        "label": "Availability",
+        "value": "Free -- US, Canada, Australia, South Korea"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "section": "models",
+    "headline": "GPT-6.3 Astra's System Card Shows Jailbreak Gains -- and Safety Disclosure Gaps",
+    "summary": "OpenAI's GPT-6.3 Astra system card shows stronger jailbreak resistance and more persistence on hard tasks, but outside analysis flags missing external evaluation results and no published sycophancy measurements. Early users report real gains -- it can write a custom C++ animation engine to produce a 30-second video from scratch with no video model -- but also mixed results: several note it's more sycophantic than prior models and doesn't always follow instructions well in coding and 3D work.",
+    "foryou": "The safety-card gaps (no external evals, no sycophancy numbers) plus user reports of sycophancy are exactly what to stress-test before putting Astra in front of customers.",
+    "specs": [
+      {
+        "label": "Jailbreak resistance",
+        "value": "Stronger than prior GPT models, per system card"
+      },
+      {
+        "label": "Video generation",
+        "value": "Writes custom code (e.g. C++) instead of using a video model"
+      },
+      {
+        "label": "Disclosed gaps",
+        "value": "No external eval results or sycophancy measurements published"
+      }
+    ],
+    "source": "TLDR AI (also: Zvi Mowshowitz, Simon Willison)",
+    "date": "2026-12-16",
+    "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"
+  },
+  {
+    "section": "models",
+    "headline": "DeepSeek Ships V4.1-Flash-1214, Closing the Gap on Larger Open Models",
+    "summary": "DeepSeek's updated V4.1-Flash-1214 addresses key limitations of earlier versions and now performs on par with open-source models several times its size, though it still trails leading proprietary models.",
+    "foryou": "A free, stronger open-weight option worth benchmarking against whatever you're currently running in cost-sensitive pipeline stages.",
+    "specs": [
+      {
+        "label": "Performance",
+        "value": "On par with open models several times its size"
+      },
+      {
+        "label": "Gap",
+        "value": "Still trails leading proprietary models"
+      },
+      {
+        "label": "License",
+        "value": "Open weights (Hugging Face)"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "section": "models",
+    "headline": "Sakana Ships Sakana Code Agent and Fugu Max v2 Orchestration Model",
+    "summary": "Sakana AI released Sakana Code, a high-performance, customizable coding agent, alongside Fugu Max v2, a new orchestration model configured as its default. Together they push the cost-efficiency/performance frontier for agentic coding. Sakana Code is available as a macOS desktop app or CLI (macOS/Linux), and Fugu Max v2 is also accessible directly via Sakana's API.",
+    "foryou": "Worth a side-by-side against your current coding-agent harness on cost and performance -- this is explicitly positioned as a Pareto-frontier push.",
+    "specs": [
+      {
+        "label": "Availability",
+        "value": "macOS desktop app, macOS/Linux CLI, API"
+      },
+      {
+        "label": "Positioning",
+        "value": "Pushes cost-efficiency/performance Pareto frontier"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://sakana.ai/sakana-code-release/"
+  },
+  {
+    "section": "models",
+    "headline": "Claude Enterprise Gets Auto, a Beta Model Router",
+    "summary": "Anthropic now lets Claude Enterprise admins turn on Auto, a beta model router that picks Haiku, Sonnet, or Opus -- and an effort level -- based on each chat's first message.",
+    "foryou": "If you're managing Claude costs across a team, Auto is worth piloting before you hand-roll your own model-selection logic.",
+    "specs": [
+      {
+        "label": "Models routed",
+        "value": "Haiku, Sonnet, Opus"
+      },
+      {
+        "label": "Status",
+        "value": "Beta, Claude Enterprise admins"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://claude.com/resources/articles/auto-model-router"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia's China Detente Unravels as Huang Faces Chip-Smuggling and Spy Allegations",
+    "summary": "Jensen Huang's dovish, chip-sales-friendly approach to China -- once backed by Trump -- is collapsing as US investigators probe Megaspeed, a company accused of smuggling billions of dollars in restricted Nvidia chips to China, and reports link a Megaspeed executive, with whom Huang reportedly had a personal relationship, to Chinese intelligence. Semafor's Andy Browne writes that this scandal, combined with new AI-cryptography concerns, is ending the short-lived detente between Washington dealmakers and China hawks.",
+    "source": "Semafor (also: Fortune)",
+    "date": "2026-12-16",
+    "url": "https://fortune.com/2026/11/10/2-scandals-1-destination-why-nvidia-cant-shake-china-smuggling-allegations/"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia Extends Amazon a Year to Pay for AI Chips as Cash Pressures Mount",
+    "summary": "Nvidia has given Amazon up to 364 days and Meta 90 days to pay for AI chip deliveries -- both well above standard terms -- according to the Financial Times and Bloomberg. The extended terms signal growing strain on buyers' cash flow as AI infrastructure spending accelerates.",
+    "source": "Web",
+    "date": "2026-12-16"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Says It Now Runs ~43,000 Internal Agents Against ~5,300 Employees",
+    "summary": "Anthropic's own workforce report shows roughly 43,000 agents running inside the company in October, against about 5,300 employees -- most of the agent work happening in collaborative teams rather than solo. The company says the shift is already changing hiring, with junior technical headcount shrinking as a share of staff.",
+    "source": "Web",
+    "date": "2026-12-16",
+    "url": "https://www.anthropic.com/research/employment-at-anthropic"
+  },
+  {
+    "section": "industry",
+    "headline": "G20 Adopts Trump's 'Super Intelligence' Term as US Rejects Global AI Rules",
+    "summary": "At the G20 Miami summit, Trump said the US \"rejects any attempt to construct a globalist regime\" to restrict or overregulate AI, while leaving the door open to bilateral guardrail talks with Xi. The resulting Doral Declaration refers to AI as \"Super Intelligence\" -- a term adopted, per a footnote, \"out of respect for the US presidency.\"",
+    "source": "Web",
+    "date": "2026-12-16",
+    "url": "https://mlq.ai/news/g20-adopts-doral-declaration-calling-ai-super-intelligence-at-us-request/"
+  },
+  {
+    "section": "tips",
+    "headline": "Study: Collaborative Multi-Agent Systems Beat Whole-Task Routing",
+    "summary": "Collaborative multi-agent systems that delegate subtasks to the right model outperform traditional whole-task routing, at lower cost than hosted routers. Experiments with Gemini 4 Neon and DeepSeek-V4.1-Flash hit a 53.1% success rate; the keys were letting the stronger model lead, tailoring hand-off instructions, and keeping a warm prompt cache.",
+    "foryou": "If you're running a multi-model pipeline, letting your strongest model orchestrate hand-offs (with a warm cache) is a concrete lever to pull before reaching for a hosted router.",
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing"
+  },
+  {
+    "section": "tips",
+    "headline": "Meta Releases Code-Proof, an Agent Skill for Formally Verifying Code",
+    "summary": "Meta's new code-proof agent skill helps AI models prove that a piece of code meets a safety rule for every possible input, with proofs checked in the Lean proof assistant.",
+    "foryou": "Worth trying on the highest-stakes functions in your agentic pipelines -- formal verification is a much stronger guarantee than a test suite.",
+    "source": "TLDR AI",
+    "date": "2026-12-16",
+    "url": "https://research.meta.ai/blog/code-proof-for-everybody"
+  }
+]
