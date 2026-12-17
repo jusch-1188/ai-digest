@@ -1,0 +1,165 @@
+[
+  {
+    "section": "models",
+    "headline": "Google Ships Gemini Decision 2, Tops Decision Benchmark",
+    "summary": "Google released Gemini Decision 2, a faster and more accurate version of its decision-making model. It tied for first place on the Artificial Analysis Decision Index, up 13 points from the prior version.",
+    "foryou": "If you're routing agent decisions through a judge or classifier model, Decision 2 is now a top-tier, faster option worth benchmarking against whatever you're using today.",
+    "specs": [
+      {
+        "label": "Benchmark",
+        "value": "Tied #1, Artificial Analysis Decision Index (+13 pts)"
+      },
+      {
+        "label": "Focus",
+        "value": "Decision/classification tasks for agents"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+    "section": "models",
+    "headline": "OpenAI Launches Skydive, a Voice-Controlled Computer Agent",
+    "summary": "OpenAI introduced Skydive, a high-speed voice interface built into ChatGPT that lets users control their computer by voice while it watches the screen and acts \"at the speed of thought.\" It's OpenAI's bid to replace the keyboard and trackpad as the primary way people direct AI agents.",
+    "foryou": "Voice-first, screen-aware control is a new agent modality to prototype against -- worth testing where it beats a scripted CLI or API flow for your own agentic tasks.",
+    "specs": [
+      {
+        "label": "Modality",
+        "value": "Real-time voice + screen awareness"
+      },
+      {
+        "label": "Platform",
+        "value": "ChatGPT, initially Mac desktop"
+      }
+    ],
+    "source": "Semafor (also: TechCrunch)",
+    "date": "2026-12-17",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+  },
+  {
+    "section": "models",
+    "headline": "Google DeepMind Releases Lyria 4 Music Model",
+    "summary": "Lyria 4 is Google DeepMind's newest music-generation model, built to act like a studio collaborator: it plans songs before generating them, builds around a user's own recordings, and can swap one section or instrument while keeping the rest intact.",
+    "foryou": "If you're building creative tools, Lyria 4's plan-then-generate structure is a pattern worth copying for any generation pipeline where partial edits matter.",
+    "specs": [
+      {
+        "label": "Modality",
+        "value": "Music generation"
+      },
+      {
+        "label": "Key feature",
+        "value": "Plans composition before generating; targeted section/instrument edits"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  {
+    "section": "models",
+    "headline": "NVIDIA Releases Open 8B Nemotron 3.5 Decision Model",
+    "summary": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8-billion-parameter model built to make fast, accurate choices from a set of user-defined options -- aimed at agent pipelines that need a cheap decision or routing step.",
+    "foryou": "An 8B open-weight decision model is small enough to self-host for routing and classification steps in your own pipelines, without the latency or cost of calling a frontier model.",
+    "specs": [
+      {
+        "label": "Parameters",
+        "value": "8B"
+      },
+      {
+        "label": "License",
+        "value": "Open, customizable"
+      },
+      {
+        "label": "Use case",
+        "value": "Fast decision/routing for agents"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+  },
+  {
+    "section": "industry",
+    "headline": "Interpretability Startup Goodfire Raises $200M at $2.1B Valuation",
+    "summary": "AI safety startup Goodfire, which is trying to reverse-engineer how large language models work, raised a $200M Series C at a $2.1B post-money valuation. The company plans to use the funding to buy more compute and staff up in pursuit of what it calls a \"Human Genome Project for AI.\"",
+    "source": "Semafor (also: TheNextWeb)",
+    "date": "2026-12-17",
+    "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
+  },
+  {
+    "section": "industry",
+    "headline": "House Democrats to Unveil 'AI Bill of Rights' Framework",
+    "summary": "Incoming House Democratic Speaker Hakeem Jeffries is set to release a broad set of AI principles -- a so-called \"AI Bill of Rights\" -- covering safety, civil rights, data centers, jobs, deepfakes, and IP, meant to guide future legislation. It notably doesn't endorse any current bill or the bicameral AI committee Senate Democrats already backed, risking a turf fight among competing committees.",
+    "source": "Semafor",
+    "date": "2026-12-17",
+    "url": "https://semafor.com/s/hq5wi021tu"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI's Eastland County, Texas Data Center Wins 10-Year Tax Break",
+    "summary": "OpenAI's proposed data center project in Eastland County, Texas secured a 10-year property tax break after an emotional county commissioners' meeting, despite resident objections. The site sits on a ranch owned by the fracking-fortune Wilks family; OpenAI has pledged $50M to a community fund, and construction could start by next summer pending permits.",
+    "source": "Semafor (also: Moneywise)",
+    "date": "2026-12-17",
+    "url": "https://moneywise.com/news/top-stories/open-ai-texas-eastland-county-data-center-property-taxes"
+  },
+  {
+    "section": "industry",
+    "headline": "US Lawmakers Press AI Data Vendors Over China Sales",
+    "summary": "American AI training-data vendors including Mercor, Surge AI and AfterQuery are under scrutiny for selling to both US and Chinese customers after Forbes reported the dual-market sales. Mercor and Surge are now winding down China business, Google has reportedly paused work with Mercor, and lawmakers have demanded answers -- the latest sign that geopolitics now reaches every layer of the AI supply chain.",
+    "source": "Semafor (also: TechCrunch)",
+    "date": "2026-12-17",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "section": "industry",
+    "headline": "Google Launches Gemini Agent to Rival Meta's Muse and OpenAI's Dots",
+    "summary": "Google rolled out its own AI agent built on Gemini, which learns a user's habits to flag missed emails and calendar conflicts, monitor pricing, and make purchases via Google Pay. Unlike OpenAI's paywalled Dots, Google is giving the agent away free and ad-free for now, betting its consumer reach and more open ecosystem will let it out-scale rivals.",
+    "source": "Semafor (also: 9to5Google)",
+    "date": "2026-12-17",
+    "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/"
+  },
+  {
+    "section": "industry",
+    "headline": "Ex-Intel CEO Gelsinger Calls AI Self-Regulation Argument 'Bogus'",
+    "summary": "Former Intel CEO Pat Gelsinger pushed back on frontier labs' argument that government shouldn't regulate AI models because nobody fully understands how they work, comparing it to approving a drug that kills people 30% of the time. He argued chipmakers' culture of hubris has underinvested in validation relative to software spend.",
+    "source": "Semafor",
+    "date": "2026-12-17",
+    "url": "https://semafor.com/s/y0x3rdxul2"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Economic Index: AI-Exposed Industries Pull Ahead on Productivity",
+    "summary": "Anthropic's December Economic Index report finds that annual labor productivity growth in the most AI-exposed US industries has run 6 percentage points ahead of the rest of the economy since 2025, though Anthropic cautions AI is probably not the only cause. The share of Claude users in exposed roles who say AI raises their productivity \"a lot\" or \"enormously\" rose from 73% to 84% between April and October, and workers' own estimate of how much of their job AI could do unsupervised rose from 36% to 44%.",
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://anthropic.com/research/economic-index-december-2026-report"
+  },
+  {
+    "section": "tips",
+    "headline": "Claude Code Adds Beta Support for MCP Event Subscriptions",
+    "summary": "Claude Code can now subscribe to events emitted by Model Context Protocol servers that support them, letting agent workflows react to server-side changes instead of polling for state.",
+    "foryou": "If your agentic pipelines poll MCP servers for state changes, switching to event subscriptions cuts latency and wasted calls -- worth wiring into your own Claude Code workflows now that it's live.",
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+  },
+  {
+    "section": "tips",
+    "headline": "OpenRouter Ships Decisions API v1, Merging Judgment and Extraction",
+    "summary": "OpenRouter's new Decisions API v1 combines judgment calls (classification/routing) and structured data extraction into a single endpoint, rather than requiring two separate calls through two different model setups.",
+    "foryou": "Collapsing judge-plus-extractor into one call is a concrete pattern to steal for your own pipelines -- fewer round-trips and less orchestration code for routing and extraction steps.",
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/"
+  },
+  {
+    "section": "tips",
+    "headline": "Diffusers.js Brings Local Image, Video and Music Generation to the Browser",
+    "summary": "Hugging Face released Diffusers.js, a JavaScript library that runs image, video and music generation models locally in the browser using the user's own GPU -- no server, API key, or data leaving the device required.",
+    "foryou": "For any client-side or privacy-sensitive generation feature, this removes your inference server and API costs entirely -- worth prototyping before you build out GPU-backed infrastructure for the same use case.",
+    "source": "TLDR AI",
+    "date": "2026-12-17",
+    "url": "https://huggingface.co/blog/diffusersjs"
+  }
+]
