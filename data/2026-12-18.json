@@ -1,0 +1,157 @@
+[
+  {
+    "section": "models",
+    "headline": "Google Launches Gemini Titanium, a Frontier Cybersecurity Model",
+    "summary": "Google introduced Gemini Titanium, a model built specifically for cyber defense. In tests against Chrome's codebase, it found 5x more verified vulnerabilities than competing models in its class.",
+    "foryou": "If you're running security scans or vulnerability triage in your pipelines, Titanium is a purpose-built model worth benchmarking against your current scanner stack.",
+    "specs": [
+      {
+        "label": "Benchmark",
+        "value": "5x more verified vulnerabilities found vs. competing models (Chrome codebase test)"
+      },
+      {
+        "label": "Focus",
+        "value": "Cyber defense / vulnerability discovery"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+    "section": "models",
+    "headline": "Meta Ships Muse Video 2 and Muse Image 2",
+    "summary": "Meta released its next-generation video and image generation models. Muse Video 2 produces clips up to 30 seconds long and accepts images, video, or audio as reference inputs for edits.",
+    "foryou": "Multi-modal reference conditioning (image+video+audio in, video out) is a pattern worth testing if you're building any creative or content-generation agent.",
+    "specs": [
+      {
+        "label": "Modality",
+        "value": "Video + image generation/editing"
+      },
+      {
+        "label": "Max clip length",
+        "value": "30 seconds"
+      },
+      {
+        "label": "Reference inputs",
+        "value": "Image, video, or audio"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+  },
+  {
+    "section": "models",
+    "headline": "Google Releases Gemini Live Duplex 1, Tops Speech-to-Speech Benchmark",
+    "summary": "Google shipped Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversation. Duplex 1 can see, listen, and talk simultaneously, and debuted at #1 on the Artificial Analysis Speech-to-Speech Index.",
+    "foryou": "If you're building voice agents, Duplex 1's simultaneous see/listen/talk capability is now the benchmark leader -- worth a head-to-head test against whatever real-time voice stack you're running today.",
+    "specs": [
+      {
+        "label": "Benchmark",
+        "value": "#1, Artificial Analysis Speech-to-Speech Index"
+      },
+      {
+        "label": "Capability",
+        "value": "Simultaneous see + listen + talk, real-time"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Set to Join the Nasdaq 100 on December 21",
+    "summary": "Nasdaq announced Anthropic will enter the Nasdaq 100 index before market open on December 21, replacing CoreWeave among others removed to make room. It's the first pure-play AI company to enter the index, following its November 19 IPO (ticker: ANT); the article notes its post-IPO trading has been volatile and investors are still working out how to value it.",
+    "source": "Web (also: The Standard HK)",
+    "date": "2026-12-18",
+    "url": "https://www.thestandard.com.hk/finance/article/351255/Anthropic-to-join-tech-heavyweights-in-Nasdaq-100-on-December-21"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI's $20B Round Stalls as Investors Lean Toward Anthropic",
+    "summary": "OpenAI is struggling to fill its scaled-back $20B funding round at a $1.25T valuation (down from an earlier $1.4T target), with only about $11B closed since early November. Investors cite a Q4 revenue miss, high cash burn, and the poorly-received GPT-6.2 Astra model, while Anthropic's $33.2B nine-month revenue and 55% share of enterprise AI spend (vs. OpenAI's 31%, per Menlo Ventures) make it the easier, now-public bet.",
+    "source": "Web (also: Fortune)",
+    "date": "2026-12-18",
+    "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
+  },
+  {
+    "section": "industry",
+    "headline": "Nvidia Pauses Several Export-Compliant AI Chip Shipments to China",
+    "summary": "Nvidia halted shipments of its L20, RTX Pro 5000, and RTX Pro 6000D GPUs to China, and canceled a small December batch of RTX Pro 5500 cards, even though all comply with current US export rules. Reuters reports the reason is unclear; the pause comes amid bipartisan Washington scrutiny of Nvidia's China dealings, after China/HK revenue hit $11.05B last quarter, up from $2.97B a year earlier.",
+    "source": "Web (also: Reuters/StockAnalysis)",
+    "date": "2026-12-18",
+    "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/"
+  },
+  {
+    "section": "industry",
+    "headline": "Cognition Acquires Security Research Firms Zellic and V12",
+    "summary": "Cognition (maker of Devin) acquired cybersecurity research outfit Zellic, known for finding remote-code-execution bugs in Telegram and Signal, along with its DARPA-derived autonomous vulnerability-research spinout V12. The deal is meant to power future Cognition security products like Devin Security and automated red-teaming.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://cognition.com/blog/zellic-joining-cognition"
+  },
+  {
+    "section": "industry",
+    "headline": "Claude for Microsoft 365 Now Integrates with Outlook",
+    "summary": "Anthropic expanded Claude for Microsoft 365 beyond Excel, PowerPoint, and Word to include Outlook, adding help with email drafting, meeting management, and document redlining directly inside Microsoft's productivity suite.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+  },
+  {
+    "section": "tips",
+    "headline": "Claude Code Best Practices Have Moved From the Prompt to the Setup",
+    "summary": "A new write-up argues the biggest lever for good Claude Code results today isn't prompt wording but how the surrounding context, environment, and tool access are configured.",
+    "foryou": "Audit your own Claude Code setup (context management, tool access, environment config) before tweaking prompts further -- that's apparently where the gains are now.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+    "section": "tips",
+    "headline": "Why You Shouldn't Trust a Single AI Benchmark Score",
+    "summary": "A deep dive argues public AI benchmarks have outsized influence on spending and perception despite researchers repeatedly finding serious flaws in them, and that incentives push some benchmarks to be intentionally misleading.",
+    "foryou": "Before picking a model off a leaderboard, run your own eval on your actual task -- the piece's bottom line is that looking at your own data beats trusting any single third-party score.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
+  },
+  {
+    "section": "tips",
+    "headline": "Bigger Inference Budgets Kept Paying Off on Unsolved Math Problems",
+    "summary": "Epoch AI's roughly $4.5M experiment found that giving models larger inference-time budgets and running more agents together kept improving results on hard, previously-unsolved math problems, solving six with no prior published solution.",
+    "foryou": "If a task is high-value enough, this is evidence that scaling test-time compute and multi-agent collaboration still has real headroom -- worth testing on your own hardest unsolved problems before assuming you've hit diminishing returns.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+  },
+  {
+    "section": "tips",
+    "headline": "Hugging Face's Tokenizers Library Hits v1.0, Up to 50x Faster",
+    "summary": "Hugging Face's tokenizers library reached a stable 1.0 release, running up to 50x faster than the last stable version while producing identical token IDs in 99.99% of cases. It now ships a WebAssembly build that runs in browsers, alongside Python, Rust, and JavaScript.",
+    "foryou": "A drop-in 50x tokenization speedup is close to a free win if tokenizers sits anywhere in your pipeline's hot path -- worth upgrading and re-benchmarking your preprocessing step.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+    "section": "tips",
+    "headline": "SGLang-Omni Serves Multimodal Models Through One OpenAI-Compatible API",
+    "summary": "SGLang-Omni is a new model server that transcribes audio, generates speech, and serves models accepting audio, image, and video input through OpenAI-compatible endpoints, with streaming transcripts and speech. It supports CUDA, Apple Silicon, Ascend NPU, Intel XPU/CPU, and MUSA, though model support varies by platform.",
+    "foryou": "If you're juggling separate servers for STT, TTS, and vision-language models, SGLang-Omni could collapse that into one OpenAI-compatible endpoint -- worth a spike before your next multimodal pipeline build.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://sgl-project.github.io/sglang-omni/"
+  },
+  {
+    "section": "tips",
+    "headline": "Cloudflare: A Third of Crawler Requests Are Redundant",
+    "summary": "Cloudflare's research found 32% of crawler requests refetch unchanged content, with search crawlers the biggest offenders since they lack prior knowledge of page changes. Cloudflare is proposing to expose network-level change signals so crawlers only refetch what actually changed.",
+    "foryou": "If you run your own scrapers or crawling agents for data pipelines, checking for a last-modified/change signal before refetching is a cheap way to cut redundant requests and latency.",
+    "source": "TLDR AI",
+    "date": "2026-12-18",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness"
+  }
+]
