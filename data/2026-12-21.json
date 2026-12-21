@@ -1,0 +1,175 @@
+[
+  {
+    "section": "models",
+    "headline": "Mistral Ships Mistral 5 Nano and Flash, Open-Weight Models Built With Nvidia",
+    "summary": "Mistral released previews of two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, developed in partnership with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and is priced at $0.21 per million input tokens and $0.60 per million output tokens.",
+    "foryou": "A cheap, Nvidia-co-developed open-weight model is worth benchmarking against whatever you're currently running for cost-sensitive agent steps.",
+    "specs": [
+      {
+        "label": "Benchmark",
+        "value": "Flash: 40.4, Artificial Analysis Intelligence Index"
+      },
+      {
+        "label": "Pricing",
+        "value": "$0.21/M input · $0.60/M output tokens"
+      },
+      {
+        "label": "License",
+        "value": "Open-weight"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+    "section": "models",
+    "headline": "Thinking Machines Launches Inkling Interaction, a Real-Time Ambient Model",
+    "summary": "Thinking Machines debuted Inkling Interaction, a real-time model that follows what a user is seeing, saying and doing. It decides on its own whether to interject or stay quiet, and keeps running background tasks while it continues listening and speaking.",
+    "foryou": "A model built to judge when to interrupt rather than always respond is a different primitive for ambient or copilot-style agents than a standard request/response loop.",
+    "specs": [
+      {
+        "label": "Modality",
+        "value": "Real-time audio + vision + action awareness"
+      },
+      {
+        "label": "Capability",
+        "value": "Autonomous turn-taking (interject or stay silent)"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  {
+    "section": "models",
+    "headline": "Salesforce's Koa Decisions Debuts at #1 on the Decision Index",
+    "summary": "Salesforce's Koa Decisions (Preview), accessible through its Agentforce Labs API, scored 81 to take the top spot on the Artificial Analysis Decision Index v2.1 — the benchmark for agent decision and classification tasks.",
+    "foryou": "If any part of your pipeline routes through a judge or classifier model, Koa Decisions is now the benchmark leader worth testing against your current router.",
+    "specs": [
+      {
+        "label": "Benchmark",
+        "value": "#1, Artificial Analysis Decision Index v2.1 (score 81)"
+      },
+      {
+        "label": "Access",
+        "value": "Salesforce Agentforce Labs API (preview)"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
+  },
+  {
+    "section": "models",
+    "headline": "Meta Releases Muse Realtime Voice for Building Voice Agents",
+    "summary": "Meta launched Muse Realtime Voice, a speech-to-speech model aimed at voice agents. It keeps a conversation flowing naturally while a Muse text model, or the developer's own agent, handles heavier work in the background.",
+    "foryou": "A dedicated speech-to-speech front end that hands off to your own agent for real work is a cleaner architecture than bolting voice onto a text-first loop.",
+    "specs": [
+      {
+        "label": "Modality",
+        "value": "Speech-to-speech, real-time"
+      },
+      {
+        "label": "Use case",
+        "value": "Voice agent front-end; hands off to text model/agent for tasks"
+      }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://research.meta.ai/blog/muse-realtime-voice"
+  },
+  {
+    "section": "industry",
+    "headline": "AI-Driven Threats Push CEOs to Give Security Teams Blank Checks",
+    "summary": "As AI gives hackers cheaper, faster capabilities and shrinks patch windows, CEOs are approving cybersecurity budget increases with little pushback. Vendors report deals that used to take months now closing in weeks, and adoption of quantum-safe cryptography is accelerating after AI labs found weaknesses in protocols protecting the internet.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/mqqyuw4114"
+  },
+  {
+    "section": "industry",
+    "headline": "Small-Footprint Data Centers Face Local Backlash Too",
+    "summary": "Private equity firm Prime Group Holdings is converting self-storage facilities into AI inference points to sidestep the regulatory fights facing large data centers, but residents in Marietta, Georgia are mobilizing against the conversions just as fast. Data centers have become a political lightning rod following the recent US midterm results.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/neoq5gpeax"
+  },
+  {
+    "section": "industry",
+    "headline": "AI's Labor Impact Shows Up as Frozen Hiring, Not Layoffs",
+    "summary": "Analysts say AI's effect on jobs is increasingly visible in what isn't happening: companies are holding headcounts steady rather than expanding even as AI lifts productivity. Anthropic said its enterprise clients are hiring less and using fewer contractors, and a New York Fed blog post found workers in AI-exposed sectors report notably higher pessimism about their job prospects.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/1cx1eyji2f"
+  },
+  {
+    "section": "industry",
+    "headline": "Gulf AI Spending Forecast to Hit $1.1 Trillion by 2050 — Still a Fraction of the Global Total",
+    "summary": "A new PwC report projects Middle East data-center spending could reach $1.1 trillion by 2050 as the region races to become a third global AI hub after the US and China, but that's a small slice of the $31 trillion expected worldwide over the same period. UAE developer Khazna secured $1.3 billion in loans to fund its expansion as bank lending to the region's AI projects picks up.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/slu6znul00"
+  },
+  {
+    "section": "industry",
+    "headline": "ASML CEO Warns a Total China Chip Cutoff Would Backfire",
+    "summary": "ASML CEO Christophe Fouquet argued export controls should protect only the most advanced lithography technology rather than cut China off completely, warning that over-restriction would push Beijing to double down on building its own tooling. He said ASML's decades-long strategy of selling older, trailing-edge equipment has kept China reliant on Western tech instead of racing to catch up.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/sjslxe2e2y"
+  },
+  {
+    "section": "industry",
+    "headline": "Incoming House Speaker Jeffries Plans Broad AI Legislative Principles",
+    "summary": "Hakeem Jeffries, the incoming US House speaker, is preparing a set of broad AI principles meant to guide future legislation under the Democrat-controlled Congress, Semafor reports.",
+    "source": "Semafor",
+    "date": "2026-12-21",
+    "url": "https://semafor.com/s/cwnkoo0g6s"
+  },
+  {
+    "section": "tips",
+    "headline": "Agent Pull Requests Need Fixing Almost 2x More Often Than Human Ones",
+    "summary": "A study found 13.7% of AI-agent pull requests ended up as bad merges needing fixes, versus 7% for human PRs — largely because agent PRs run much bigger (29% exceed 500 lines vs. 15% for humans). Human review of agent PRs happened only a third of the time and didn't meaningfully cut defects, but passing CI checks did modestly reduce the need for follow-up fixes.",
+    "foryou": "If agent-authored PRs are flowing through your pipeline, lean on CI gating over human review alone, and watch diff size — oversized agent PRs are the biggest defect driver here.",
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+  },
+  {
+    "section": "tips",
+    "headline": "Devin's Neon-vs-Opus Test Shows Benchmarks Miss Real Coding UX",
+    "summary": "Devin integrated Google's Gemini 4 Neon into its agent harness and found it delivered a better user experience than Opus 5.5 despite similar coding-benchmark scores — fewer scope-overreach complaints and better task completion from staying in scope and working through blockers. Opus still led on verification and UI work, pointing toward multi-model harness architectures over a single best model.",
+    "foryou": "Benchmark parity doesn't mean UX parity inside a harness — worth running your own async-task comparison between Neon and Opus rather than trusting leaderboard scores alone.",
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://devin.ai/blog/neon-vs-opus"
+  },
+  {
+    "section": "tips",
+    "headline": "Hugging Face's SmolSwarm Trains Agents to Collaborate via Self-Distillation",
+    "summary": "SmolSwarm is an open recipe for training AI agents to work together through a shared message board, fine-tuning Qwen3.5-9B on transcripts of its own successful teamwork rather than on human-labeled data.",
+    "foryou": "A self-distillation recipe for multi-agent collaboration is directly reusable if you're building swarms of small, cheap agents instead of one large model doing everything.",
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://huggingface.co/blog/smolswarm"
+  },
+  {
+    "section": "tips",
+    "headline": "Perplexity Launches a Coding Agent That Spans Local, Remote and Cloud",
+    "summary": "Perplexity introduced Perplexity for Engineering, a coding agent built to work across local machines, remote servers, and cloud environments in one workflow.",
+    "foryou": "Worth a quick trial if your current coding agent struggles to bridge local dev and remote/cloud execution in a single session.",
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+  },
+  {
+    "section": "tips",
+    "headline": "Hermes Mobile Lets You Run Your Open-Source Agent From Your Phone",
+    "summary": "Hermes Mobile is a new app that lets users chat with their self-hosted Hermes agent from a phone to research, write, code and automate — whether the agent runs on a PC, a laptop, or in Hermes Cloud.",
+    "foryou": "A lightweight pattern worth copying if you want phone-based check-ins on your own agents without building a custom remote client.",
+    "source": "TLDR AI",
+    "date": "2026-12-21",
+    "url": "https://hermesagent.com/mobile"
+  }
+]
