@@ -1,0 +1,131 @@
+[
+  {
+    "section": "models",
+    "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at flat pricing",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 for coding, analysis, and design, keeping the same per-token pricing as their 5.5 predecessors. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index versus GPT-6.3 Astra's 61, and testers reported it building a working Linux VM in a browser and catching new security bugs in already-audited Firefox code. A new classifier also blocks pretraining-data, tokenizer, and optimizer research requests, routing cryptography and some biology queries back to Opus 5.",
+    "foryou": "If you're running agentic coding pipelines, the conscientiousness bump (deeper source-reading, more self-checking) matters more than the raw benchmark delta — worth a side-by-side on your own eval set before swapping models mid-project.",
+    "specs": [
+      { "label": "Opus 5.6 pricing", "value": "$4 / $20 per 1M tokens (in/out)" },
+      { "label": "Sonnet 5.6 pricing", "value": "$2 / $10 per 1M tokens (in/out)" },
+      { "label": "Artificial Analysis Intelligence Index", "value": "65 (Opus 5.6) vs. 61 (GPT-6.3 Astra)" },
+      { "label": "Restricted capabilities", "value": "Pretraining/tokenizer/optimizer research, crypto & some biology routed to Opus 5" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+    "section": "models",
+    "headline": "OpenAI launches GPT-6.2 Cyber, a vetted-access model for finding and patching exploits",
+    "summary": "OpenAI's strongest model yet for offensive and defensive security work can find a vulnerability, build a working exploit to prove it's real, then write and test a patch — even without source code, which OpenAI calls 'scan what you ship.' On ExploitBench PLUS, a preliminary benchmark of known Chrome bugs, it succeeded on 43 of 52 (82.7%), ahead of Gemini Titanium's 33 and Claude Mythos 5.2's 19, though the test used disabled sandboxing and one attempt per case. Access is restricted to vetted customers through OpenAI's Daybreak Red program or select Amazon Bedrock customers, with required strong logins, managed devices, and staff-use monitoring.",
+    "foryou": "This is a live demonstration of how fast offense-capable models are improving — if you ship anything internet-facing, assume adversaries without vetted access will have comparable capability within a generation or two, and prioritize patching cadence accordingly.",
+    "specs": [
+      { "label": "Pricing", "value": "$40/$200 per 1M tokens (in/out); $80/$300 above 272K input tokens" },
+      { "label": "Cost vs GPT-6.2 Astra", "value": "5x" },
+      { "label": "ExploitBench PLUS (Chrome bugs)", "value": "82.7% (43/52) vs. Gemini Titanium 33, Claude Mythos 5.2 19" },
+      { "label": "Access", "value": "Vetted customers only, via Daybreak Red or select Amazon Bedrock" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+  },
+  {
+    "section": "models",
+    "headline": "Moonshot AI ships Kimi K3.2 Flash with 1M context and native video I/O",
+    "summary": "Kimi K3.2 Flash is Moonshot AI's speed- and cost-optimized model, with a 1M-token context window and native image and video input, aimed at latency-sensitive uses like real-time assistants and browser automation. It's live now in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app, with API access and open weights promised in the coming weeks. The model is also optimized for Huawei Ascend 950DT and T-Head Zhenwu M890 chips.",
+    "foryou": "At $0.30/$1.20 per million tokens with 98%-cheaper cached input, this is squarely built for high-volume agent loops — worth benchmarking against your current flash-tier model for any pipeline step that's latency- or cost-bound rather than quality-bound.",
+    "specs": [
+      { "label": "Context window", "value": "1M tokens, native image/video input" },
+      { "label": "Pricing", "value": "$0.30 / $1.20 per 1M tokens (in/out)" },
+      { "label": "Cached input", "value": "$0.006 per 1M tokens (~98% cheaper)" },
+      { "label": "Availability", "value": "Kimi Work/Code/app now; API + open weights in coming weeks" }
+    ],
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI launches Voyager, an early-access program built around its unreleased GPT-Ada model",
+    "summary": "Voyager gives select companies and researchers hands-on access to OpenAI's most advanced internal capabilities before public release, pairing partners with OpenAI teams to apply them to specific hard problems. The first model available through the program, GPT-Ada, has reportedly shown strong results in chip design, kernel optimization, robotics, forecasting, cosmology, and particle physics. It's a narrower, white-glove alternative to OpenAI's usual broad model launches.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://openai.com/index/voyager/"
+  },
+  {
+    "section": "industry",
+    "headline": "Physicists credit GPT-Ada with progress on decades-old open problems",
+    "summary": "Two preprints describe physicists using GPT-Ada, the first model available through OpenAI's Voyager program, to make headway on long-standing theoretical puzzles: one derives the simplest known model of an accelerating universe in M-theory with unusually precise quantum-fluctuation calculations, and the other simulates Standard Model particles over time without the distortion that normally creeps into long runs. OpenAI frames both as evidence the model contributes to open theoretical work, not just engineering tasks.",
+    "source": "TLDR AI (also: OpenAI)",
+    "date": "2026-12-23",
+    "url": "https://openai.com/index/gpt-ada-physics/"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic rewrites Claude's constitution around role and character, adds multi-agent rules",
+    "summary": "Version 2 replaces v1's four ranked values with a structure built on the interplay between Claude's role and its character, keeping safety as the top priority. It adds explicit guidance for autonomous multi-agent work — refuse to join illicit behavior by other agents, report it to a human, and go 'safely passive' if the principal hierarchy seems compromised — and swaps the old dual-newspaper and senior-employee tests for a single 'exemplary professional test,' dropping the term 'corrigibility' altogether.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  {
+    "section": "industry",
+    "headline": "Earendil raises $25M seed, launches open-source agentic OS Pi Roam",
+    "summary": "Vienna-based Earendil, led by former Sentry engineer Armin Ronacher, raised a $25M seed from USV, Accel, and Balderton alongside the release of Pi Roam — an open-source 'agentic operating system' that lets multiple users build, share, and run agents on its Pi harness, with per-space roles and permissions. Its earlier release, Pi Durable, is already seeing 2.4 million downloads a week; Earendil keeps the software open while monetizing through paid inference and services under the Radius brand.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  {
+    "section": "industry",
+    "headline": "Amazon ends its outside-agent ban, strikes shopping deal with Instinct",
+    "summary": "Amazon will surface Alexa shopping recommendations — potentially including ads — inside Instinct's app and text agent, its first partnership with an external AI platform after blocking dozens of outside agents from its catalog. The deal stops short of letting Instinct complete purchases directly; it routes shoppers to Amazon's own site or app to check out. It also reverses a combative stance that included Amazon suing Perplexity last November over agent-driven shopping.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+    "section": "industry",
+    "headline": "Chinese AI developers tune models around domestic chips as US export curbs tighten",
+    "summary": "With US chip-export restrictions tightening further, Chinese AI developers are increasingly optimizing their models specifically for domestic hardware rather than treating it as a fallback — a shift that mirrors Moonshot's own K3.2 Flash optimization for Huawei and T-Head chips this week. It signals a maturing, parallel hardware-software stack inside China's AI industry rather than a stopgap.",
+    "source": "TLDR AI (also: South China Morning Post)",
+    "date": "2026-12-23",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+  },
+  {
+    "section": "tips",
+    "headline": "Why reasoning tokens unlock facts a model 'knows' but can't retrieve directly",
+    "summary": "A new analysis argues that enabling reasoning substantially improves a model's ability to produce correct answers by giving it more chances to regenerate the right internal patterns — rewording or adding entities until something triggers the correct retrieval. The piece ties this directly to why prompt engineering works at all: semantically similar instructions can land very differently depending on whether they happen to trigger the retrieval circuit holding the right fact.",
+    "foryou": "Next time a prompt tweak inexplicably fixes a wrong answer, don't just bank the fix — it's evidence the model's knowledge was there but lossy, so treat rephrasing and reasoning-mode toggles as a standard retry step in your pipelines, not a last resort.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/"
+  },
+  {
+    "section": "tips",
+    "headline": "OpenRouter adds encrypted inference so providers can't read your prompts",
+    "summary": "OpenRouter now offers trusted-execution-environment (TEE) inference: appending ':tee' to a model name routes the request to providers running it on isolated hardware that keeps the prompt and response opaque even to the provider operating the model. It's an opt-in tag rather than a separate product, so existing integrations can adopt it with a one-line model-name change.",
+    "foryou": "If you route sensitive customer or proprietary data through third-party model providers via OpenRouter, this closes a real trust gap cheaply — worth testing the ':tee' variants of whatever models you already use for latency/cost overhead before rolling it out broadly.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
+  },
+  {
+    "section": "tips",
+    "headline": "Google Antigravity comes to Android and iOS for remote agent monitoring",
+    "summary": "Google's agentic coding environment Antigravity now lets developers watch an agent's live progress and steer it in real time from a phone, whether the agent is running locally or remotely. It extends Antigravity's build-and-supervise workflow beyond the desktop rather than adding new model capability.",
+    "foryou": "If you kick off long-running agentic coding tasks and then step away, this is the kind of monitoring loop worth having regardless of which harness you use — check whether your own setup (or a lightweight wrapper) can text/push you the same way.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  {
+    "section": "tips",
+    "headline": "New benchmark times how well AI agents can post-train a model under a real budget",
+    "summary": "Surge-RSI gives agents 12 hours and a metered $10,000 to post-train a released production model (Inkling 2 Small) toward one of four professional-work benchmarks, with part of the budget also paying for a teacher and a grader model. It's designed to test frontier models' skill as post-training researchers under realistic cost and time constraints, not just raw capability.",
+    "foryou": "If you're building or evaluating any self-improving or auto-fine-tuning pipeline, this benchmark's budget-and-time framing is a more honest proxy for real-world ROI than open-ended capability evals — worth reading the methodology even if you never run the benchmark itself.",
+    "source": "TLDR AI",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.32598"
+  }
+]
