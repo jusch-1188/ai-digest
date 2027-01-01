@@ -1,0 +1,197 @@
+[
+  {
+    "section": "models",
+    "headline": "xAI Ships Grok 5, Pitched as a Cost-Efficient Frontier Model for Engineering and Science",
+    "summary": "Grok 5 targets hard problems in engineering, math, and science, with API pricing 50% off during its beta and costing less than half of other frontier models on some benchmarks. A second TLDR issue reported the beta is now open to select users for feedback and that Grok 5 exceeds all publicly released frontier models on some real-world SpaceX/Tesla benchmarks.",
+    "foryou": "If Grok 5 holds up outside SpaceX/Tesla's own benchmarks, the discounted beta pricing makes it worth a side-by-side cost/quality test against whatever you're currently using for engineering-heavy agent tasks.",
+    "specs": [
+      { "label": "Pricing", "value": "50% off API during beta" },
+      { "label": "Positioning", "value": "Pareto frontier of cost-efficiency vs other frontier models" },
+      { "label": "Reported benchmarks", "value": "Exceeds publicly released frontier models on some real-world SpaceX/Tesla benchmarks" }
+    ],
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://spacexsi.com/news/grok-5"
+  },
+  {
+    "section": "models",
+    "headline": "A Four-Person Team Built River AI's 2.66-Trillion-Parameter Open-Weight Model in 60 Days",
+    "summary": "River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters, built by a team of four in about 60 days, a striking data point on how far small teams can now push frontier-scale training.",
+    "foryou": "Worth watching as a signal of how de-teamed frontier-scale training has become; if River-1 benchmarks well, it's a candidate for cheap self-hosted inference at scale.",
+    "specs": [
+      { "label": "Parameters", "value": "2.66 trillion" },
+      { "label": "Team size", "value": "4 people" },
+      { "label": "Build time", "value": "~60 days" },
+      { "label": "Weights", "value": "Open-weight" }
+    ],
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://river.ai/river-1-base"
+  },
+  {
+    "section": "models",
+    "headline": "Ant Group's LLaDA Drafts and Checks Multiple Tokens in a Single Pass, Running 3.27x Faster",
+    "summary": "LLaDA3.0-Air-Preview, an open vision-language diffusion model from Ant Group, drafts several tokens at once and verifies them in a single pass without a separate draft model. Ant reports it runs 3.27 times as fast on general tasks as generating one token at a time.",
+    "foryou": "If the speedup holds in your own workloads, a parallel-decoding diffusion LM is worth benchmarking for latency-sensitive agent steps where you're currently paying for slow autoregressive decoding.",
+    "specs": [
+      { "label": "Speedup", "value": "3.27x vs one-token-at-a-time decoding" },
+      { "label": "Architecture", "value": "Vision-language diffusion model, single-pass multi-token drafting" },
+      { "label": "Access", "value": "Open weights on Hugging Face" }
+    ],
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+  },
+  {
+    "section": "models",
+    "headline": "Alibaba Ships Qwen-Image-3.5 and Qwen-Audio-4-Live, Expanding Qwen's Multimodal Lineup",
+    "summary": "Qwen-Image-3.5 can combine people, products, backgrounds, and styles from up to 10 reference images in one request, and Alibaba says users can edit an image over 100 times while keeping untouched areas consistent. Alongside it, Qwen-Audio-4-Live lets users interrupt a spoken reply mid-sentence to change or add instructions, using pauses and intonation to tell an interruption from a hesitation.",
+    "foryou": "The 10-reference-image compositing and interruptible voice model are both worth testing if you're building multimodal agent interfaces that need to handle mid-turn corrections gracefully.",
+    "specs": [
+      { "label": "Qwen-Image-3.5", "value": "Up to 10 reference images per request; 100+ edits with consistency" },
+      { "label": "Qwen-Audio-4-Live", "value": "Real-time interruption handling via pause/intonation detection" }
+    ],
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://www.qwencloud.com/models/qwen-image-3.5"
+  },
+  {
+    "section": "models",
+    "headline": "Alibaba's AgentScope Team Releases Three 'Piccolo' Action Models (4B/9B/27B)",
+    "summary": "Alibaba's AgentScope team released Piccolo models at 4B, 9B, and 27B parameters that choose actions directly from text or screenshots, aimed at agentic control tasks rather than open-ended chat.",
+    "foryou": "The smallest (4B) size is worth a look if you need a cheap, locally-hostable action-selection model for a UI-automation or computer-use style agent, rather than routing every click decision through a frontier model.",
+    "specs": [
+      { "label": "Sizes", "value": "4B, 9B, 27B parameters" },
+      { "label": "Input", "value": "Text or screenshots" },
+      { "label": "Focus", "value": "Action selection for agentic control" }
+    ],
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://news.sulat.com/2027/01/01/piccolo-1-5"
+  },
+  {
+    "section": "models",
+    "headline": "In a Year-Long Agent Simulation, OpenAI's GPT-6.3 Astra Out-Earned Anthropic's Opus 5.6 Running a Virtual Business",
+    "summary": "Andon Labs let AI models run virtual vending-machine businesses autonomously for a simulated year, starting each at $5,550 in value. GPT-6.3 Astra averaged nearly $74,000 across six runs, ahead of Opus 5.6's roughly $55,000 average, and some models grew their business more than 13-fold. Andon's real physical AI-run market in San Francisco, launched in April, has yet to turn a profit after eight months.",
+    "foryou": "Treat this as a signal of agentic business-operation strength rather than a general coding/reasoning ranking, worth factoring in if you're evaluating models for autonomous multi-step commercial decisions rather than single-shot tasks.",
+    "specs": [
+      { "label": "Starting value", "value": "$5,550 per simulated business" },
+      { "label": "GPT-6.3 Astra avg (6 runs)", "value": "~$74,000" },
+      { "label": "Opus 5.6 avg", "value": "~$55,000" },
+      { "label": "Best growth", "value": "13x+ for top models" },
+      { "label": "Real-world caveat", "value": "Andon's physical SF market not yet profitable after 8 months" }
+    ],
+    "source": "Semafor",
+    "date": "2027-01-01",
+    "url": "https://semafor.com/s/3l9xfwkx8r"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI, Anthropic, Meta, Google and Others Sign Non-Binding Accord to Hire Outside AI Safety Auditors",
+    "summary": "Major AI and tech companies, including OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, and Microsoft, have signed a voluntary, non-binding accord with the White House to hire independent safety auditors and stand up internal assurance teams and board-level oversight committees. Critics note external auditing has previously been industry-funded and unable to fully scrutinize model behavior, and the accord still leaves each company to define what counts as a 'safe' model.",
+    "source": "TLDR AI (also: Semafor)",
+    "date": "2027-01-01",
+    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+  },
+  {
+    "section": "industry",
+    "headline": "ChatGPT Desktop Reportedly Sends Local Code Changes to OpenAI Even With Analytics Turned Off",
+    "summary": "A security analysis found that ChatGPT Desktop uploads local code changes to an OpenAI analytics endpoint each turn, up to 1 MiB of plain-text diffs including uncommitted work, even when a user has disabled model training and analytics in settings.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+    "section": "industry",
+    "headline": "Anthropic Makes Security Its Top 2027 Priority After Fending Off a Hacking Attempt",
+    "summary": "Anthropic has reallocated top capabilities staff to security over recent months and plans to increase that focus further in January, after the company said it fended off its own hacking attempt this past week. CEO Dario Amodei called for a 'Race to the Top on security' across the industry and said Anthropic broadly supports legislation tying AI R&D compute access to security milestones. Anthropic also plans to publish new principles on user privacy and audit its own vendor data-handling practices in the coming weeks. The announcement lands alongside a rare NSA warning that AI advances are putting government systems and critical infrastructure at risk, and predictions from Microsoft's Mustafa Suleyman and Cloudflare's Matthew Prince of a rough year ahead on cybersecurity.",
+    "source": "TLDR AI (also: Semafor)",
+    "date": "2027-01-01",
+    "url": "https://semafor.com/s/su1ggz5x10"
+  },
+  {
+    "section": "industry",
+    "headline": "Musk Disputes Report That SpaceX Engineers Used Claude to Improve Grok",
+    "summary": "A report alleges SpaceX engineers used Anthropic's Claude to help improve Grok for more than a year; Elon Musk has disputed the account. If accurate, the practice would raise the same distillation and terms-of-service questions that have dogged other labs accused of training on rivals' model outputs.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+  },
+  {
+    "section": "industry",
+    "headline": "Xiaomi's XR-2 Robots Fold 3,294 Boxes Autonomously in a 20-Hour Factory Run",
+    "summary": "Xiaomi reports its XR-2 model folded 3,294 boxes without human intervention during a 20-hour factory run, and followed natural-language instructions across more than 200 tasks in unfamiliar settings without additional training.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+  },
+  {
+    "section": "industry",
+    "headline": "A Warehouse Robot Folded 850 Napkins in a Day at 99.4% Success, Still at 60% of Human Speed",
+    "summary": "As general-purpose AI models get better at spatial reasoning, robotics teams are finding their edge comes from collecting and testing data on real deployments rather than simulation alone. One example cited: a robot folded 850 napkins in a day with 99.4% success and no human intervention, though still at roughly 60% of human speed.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://itcanthink.substack.com/p/is-robot-learning-over"
+  },
+  {
+    "section": "industry",
+    "headline": "Open-Weight Advocates 'Go on Offense' for 2027 as Mistral Claims It Closes the Gap on 2-3% of Rivals' Compute",
+    "summary": "Hugging Face CEO Clément Delangue said open-weight proponents will go into 'wartime founder mode' in 2027 (Nvidia, a $12B+ investor in Hugging Face, replied 'We're all in!'). Mistral CEO Arthur Mensch said Mistral catches up to frontier labs within four to six months using just 2-3% of their compute, arguing a short capability lag barely matters to most businesses given open models' cost advantage. Microsoft's Mustafa Suleyman took the other side, predicting open models will actually lose ground in 2027 as labs clamp down on distillation.",
+    "source": "Semafor",
+    "date": "2027-01-01",
+    "url": "https://semafor.com/s/lgydo4uhww"
+  },
+  {
+    "section": "industry",
+    "headline": "OpenAI Reportedly Had 10,000 Agents Working Together to Claim a Navier-Stokes Solution",
+    "summary": "Investor Elad Gil said OpenAI had 10,000 agents coordinating autonomously on Navier-Stokes, a notoriously hard mathematical problem, which the lab claims to have solved, citing it as an example of 2027's shift from single supervised AI bots to self-coordinating agent teams. The claim is reported secondhand via Gil's commentary rather than an OpenAI publication, so treat the 'solved' framing as unverified until OpenAI or independent mathematicians confirm it.",
+    "source": "Semafor",
+    "date": "2027-01-01",
+    "url": "https://semafor.com/s/0zbngcl75r"
+  },
+  {
+    "section": "tips",
+    "headline": "Independent-Then-Compare Beats Open Discussion for Multi-Agent Code Review, 240-Session Test Finds",
+    "summary": "Testing how AI reviewers behave when they see each other's findings too soon, Chorus's developer found agents that reviewed files independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion from the start and 91.1% for a single agent alone. On one tricky billing bug, independent reviewers caught it 19 times in 20 attempts versus 9 times for a single agent.",
+    "foryou": "If you're running multi-agent code review, structure it as independent-pass-then-compare rather than letting agents discuss as they go, this test suggests that ordering alone is worth several points of error-catch rate.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"
+  },
+  {
+    "section": "tips",
+    "headline": "Meta's RML-Agent Stops ML Research Agents From Being Misled by One Bad Experiment",
+    "summary": "RML-Agent is a set of methods from Meta that help AI agents doing machine-learning research avoid over-trusting a single experimental result: one method diagnoses why an experiment failed before counting it against an idea, and a second (still in progress) retests promising results before the agent trusts them.",
+    "foryou": "If your agents run their own experiments and self-report results, borrowing this failure-diagnosis-before-verdict pattern could cut down on agents prematurely abandoning good ideas or over-trusting lucky runs.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://github.com/facebookresearch/rml-agent"
+  },
+  {
+    "section": "tips",
+    "headline": "Running 10 Coding Agents in Parallel Nearly Filled a Disk: 132 Git Worktrees Ate 82 GB",
+    "summary": "A team running coding agents in parallel across one repository found that 132 Git worktrees consumed 82 GB of disk space, leaving just 115 MB free, a concrete warning about an easy-to-miss resource cost of scaling up parallel agentic coding.",
+    "foryou": "If you're fanning out coding agents across worktrees, add disk-usage monitoring and a worktree-cleanup step to your harness now, before you hit this wall mid-run.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935"
+  },
+  {
+    "section": "tips",
+    "headline": "A Real-World Test of Google's Research-Visuals Skill Compares Three Ways to Draw Diagrams",
+    "summary": "Developer Flavio Copes tested three approaches Google's research-visuals skill uses to produce diagrams, from coded charts to AI-generated maps, using submarine cable data as the test case, surfacing where each approach holds up and where it breaks down.",
+    "foryou": "Worth a skim before you pick a charting approach for your next data-heavy artifact or report; the coded-chart approach is usually the safer default when accuracy matters more than visual flair.",
+    "source": "TLDR AI",
+    "date": "2027-01-01",
+    "url": "https://flaviocopes.com/research-visuals"
+  },
+  {
+    "section": "tips",
+    "headline": "As Code Gets Cheap, Verification Becomes the Hard Part, Microsoft and Box Executives Say",
+    "summary": "Box CEO Aaron Levie says companies can now code new features faster than they can design, plan, or sell them, forcing a rethink of how tech companies operate, with product management alone needing to move roughly 10x faster to keep pace. Microsoft's Satya Nadella says that as code becomes cheap, 'what has become hard is verification,' with forward-deployed engineer now one of Microsoft's fastest-growing roles even as Google's Sundar Pichai says 75% of Google's new code is AI-generated.",
+    "foryou": "If your pipelines are already generating most of their own code, the bottleneck worth investing in next is verification tooling and process, not more code-generation throughput.",
+    "source": "Semafor",
+    "date": "2027-01-01",
+    "url": "https://semafor.com/s/9ux08l548v"
+  }
+]
